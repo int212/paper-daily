@@ -1,6 +1,6 @@
 {
-  "generated_at": "Sun, 06 Dec 2026 03:05:44 +0000",
-  "generated_at_iso": "2026-12-06T03:05:44.104025+00:00",
+  "generated_at": "Mon, 07 Dec 2026 03:11:08 +0000",
+  "generated_at_iso": "2026-12-07T03:11:08.051534+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -26390,7 +26390,7 @@
     "new_paper_count": 0,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-05T03:28:51.117881+00:00",
+    "collection_cutoff_iso": "2026-12-06T03:05:44.104025+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
