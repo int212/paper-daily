@@ -1,6 +1,6 @@
 {
-  "generated_at": "Mon, 07 Dec 2026 03:11:08 +0000",
-  "generated_at_iso": "2026-12-07T03:11:08.051534+00:00",
+  "generated_at": "Tue, 08 Dec 2026 07:28:52 +0000",
+  "generated_at_iso": "2026-12-08T07:28:52.896527+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -357,6 +357,106 @@
       "first_seen_at": "2026-12-01T10:32:17.643070+00:00",
       "last_seen_at": "2026-12-01T10:32:17.643070+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.10449v1",
+      "source": "arXiv",
+      "title": "Teaching through Trajectories: Shaping Student Reasoning with On-Policy Distillation",
+      "authors": [
+        "Yayuan Li",
+        "Shimin Chen",
+        "Limeng Qiao",
+        "Guanglu Wan",
+        "Yinghuan Shi"
+      ],
+      "summary": "On-policy distillation (OPD) provides teacher supervision only at contexts visited by training trajectories. Default student rollouts may therefore offer limited practice of useful behaviors or insufficient exposure to contexts for correction. We systematically study how actively shaping different student trajectories changes these learning opportunities and what students ultimately learn from them. We introduce three strategies for shaping student trajectories in OPD: Concise prompting, Visual Recall, and disagreement-guided sampling (DGS). Our analysis identifies two complementary roles of trajectories: eliciting behaviors for supervised practice and exposing contexts for corrective supervision. We show through theoretical analysis and experiments how cue-conditioned supervision can reinforce student behavior without the cue. Building on these findings, we introduce RollCraft, a plug-and-play framework for designing and composing trajectory-generation strategies. It adapts to different models. Experiments across text and visual reasoning benchmarks, different teacher models, and multiple distillation schemes demonstrate consistent gains in average performance in the evaluated OPD and on-policy self-distillation settings.",
+      "published": "2026-12-07T06:47:55Z",
+      "updated": "2026-12-07T06:47:55Z",
+      "paper_url": "http://arxiv.org/abs/2612.10449v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10449v1",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.552,
+          "level": "medium",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.406,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.552,
+        "level": "medium",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL、cs.CV、cs.LG",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "On-policy distillation (OPD) provides teacher supervision only at contexts visited by training trajectories.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL、cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.34756v1",
@@ -1839,6 +1939,207 @@
       "first_seen_at": "2026-05-29T20:54:13.788108+00:00",
       "last_seen_at": "2026-05-29T21:12:47.295210+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11322v1",
+      "source": "arXiv",
+      "title": "Not All Teachers Are Reachable: A Statistical Manifold View of On-Policy Distillation",
+      "authors": [
+        "Mohan Jing",
+        "Yue Yang",
+        "Kaili Zhang",
+        "Bo Tang",
+        "Tao Liu",
+        "Weiqing Li"
+      ],
+      "summary": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers. However, it remains unclear whether a student can represent its teacher's output distributions. From a statistical manifold perspective, a teacher is unreachable when its output distributions lie off the student's manifold, which is the set of distributions the student architecture can represent. The same-architecture RL teacher is reachable by construction, and larger same-family teachers are harder to fit. Distilled from its own RL model, Qwen3-1.7B reaches a final top-16 overlap ratio of 0.9816 and a KL divergence of 0.0016. With Qwen3-4B-RL and Qwen3-8B-RL as teachers, its overlap ratio plateaus near 0.75, with final KL of 0.2907 and 0.1665, respectively. Normalized geometric mixtures of pre-RL and RL output distributions remain close to the student's manifold. Across five mixture weights from 0.8 to 1.2, Qwen3-1.7B/4B/8B fit their respective geometric mixture targets with final overlap ratios above 0.94 and KL below 0.01. In multi-teacher OPD, domain-routed distillation yields a closer fit to each domain's RL teacher than unrouted distillation from mixtures of the teachers' output distributions, achieving a mean final overlap ratio of 0.9759 and a mean KL of 0.0036 across math and code. The code is available on https://github.com/Jmh0527/Not-All-Teachers-Are-Reachable.",
+      "published": "2026-12-07T15:39:39Z",
+      "updated": "2026-12-07T15:39:39Z",
+      "paper_url": "http://arxiv.org/abs/2612.11322v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11322v1",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.49,
+          "level": "medium",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI、cs.LG",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.49,
+        "level": "medium",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI、cs.LG",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "On-policy distillation (OPD) offers a compute-efficient method for transferring capabilities from reinforcement learning (RL) teachers.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10977v1",
+      "source": "arXiv",
+      "title": "Hands-on Policy Distillation for Diffusion",
+      "authors": [
+        "Kuanning Wang",
+        "Tianyi Xu",
+        "Chuyu Shen",
+        "Shengqian Li",
+        "Yanwei Fu",
+        "Qi Dong",
+        "Xu Cai"
+      ],
+      "summary": "We study cross-space long-trajectory distillation, a setting that has received limited research attention despite its substantial potential to advance diffusion models across both pretraining and post-training. In this setting, diffusion students inherit generative skills from pretrained teachers while preserving their original sampling schedules. Nonetheless, backpropagating supervision from generated samples through long denoising trajectories remains challenging, as increasing computation alone does not ensure steady convergence, a limitation also well known in Reinforcement Learning (RL) when optimizing rewards on final outputs. We present Hands-on Policy Distillation (HOPD), which achieves stable learning even with a small backward budget by matching distributions in teacher space. At its core is Additive Jump Backpropagation (AJB), a novel method that approximates trajectory outputs with bounded error using sparsely selected rollout steps and propagates supervision through independent local gradients. Moreover, AJB extends to and improves conventional step distillation and RL. Experiments demonstrate effective knowledge transfer even between vastly different models, e.g., from 22B LTX-2.5 to a 1.3B Wan2.1 student. Notably, incorporating HOPD during pretraining boosts the GenEval score to 66.55% in just 9 additional GPU-hours, while standard pretraining from the same checkpoint hovers around 37.73% despite about ten times as much compute. Our project page is available at https://sressers.github.io/HOPD",
+      "published": "2026-12-07T12:42:04Z",
+      "updated": "2026-12-07T12:42:04Z",
+      "paper_url": "http://arxiv.org/abs/2612.10977v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10977v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.49,
+          "level": "medium",
+          "reason": "关键词命中：OPD、policy distillation、trajectory distillation；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "OPD",
+            "policy distillation",
+            "trajectory distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.49,
+        "level": "medium",
+        "reason": "关键词命中：OPD、policy distillation、trajectory distillation；arXiv 分类重合：cs.CV、cs.LG",
+        "keyword_hits": [
+          "OPD",
+          "policy distillation",
+          "trajectory distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We study cross-space long-trajectory distillation, a setting that has received limited research attention despite its substantial potential to advance diffusion models across both pretraining and post-training.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：OPD、policy distillation、trajectory distillation；arXiv 分类重合：cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.01698v1",
@@ -6225,6 +6526,660 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10360v1",
+      "source": "arXiv",
+      "title": "A Memory You Can't Recall Is No Memory at All: MEMENTO for Query-Agnostic KV Cache Compression in Multi-Turn Inference",
+      "authors": [
+        "Liangzhao Chen",
+        "Hoang Anh Duy Le",
+        "Jianwen Xie",
+        "Zhuang Wang",
+        "Anshumali Shrivastava",
+        "Zhaozhuo Xu"
+      ],
+      "summary": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest before it is known if a later turn will need them. We argue that such a memory is useful only when it is both available and accessible to attention: the entries worth retaining are not those that look important now but those future queries will attend to. Yet existing eviction policies score tokens by static heuristics or current-query attention, so a token that spikes once can outlive one that later queries attend to repeatedly, only to remain inaccessible itself. We propose MEMENTO, a training-free KV cache eviction method that measures accessibility directly by letting the model reread its memory context. Since decoding is memory-bound, MEMENTO batches rereading into the decoding forward pass at a cost of only $1+ε$ forward passes per step. Our geometric analysis shows that the tokens MEMENTO retains are accessible to more future queries than those selected by current-query attention, so that at the same budget it incurs a lower expected attention-output error. Across BrowseComp-Plus, $τ^2$-bench, and SWE-bench Verified with two 30B-scale reasoning models, MEMENTO outperforms eviction baselines and, with Muse-Glimmer-30B, nearly matches full-cache accuracy on BrowseComp-Plus and SWE-bench Verified with as little as 12% of the full-attention KV cache.",
+      "published": "2026-12-07T05:13:20Z",
+      "updated": "2026-12-07T05:13:20Z",
+      "paper_url": "http://arxiv.org/abs/2612.10360v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10360v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "seed_topic": "kvcache_compression_storage_scheduling",
+      "matches": [
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.432,
+          "level": "medium",
+          "reason": "关键词命中：KV cache compression、KV cache eviction；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "KV cache compression",
+            "KV cache eviction"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "kvcache_compression_storage_scheduling",
+        "topic_name": "KV cache 压缩与存储调度",
+        "score": 0.432,
+        "level": "medium",
+        "reason": "关键词命中：KV cache compression、KV cache eviction；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "KV cache compression",
+          "KV cache eviction"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "In multi-turn agentic inference the information a turn needs can lie anywhere in a context that grows without bound across user requests and tool interactions, yet a limited budget forces the KV cache (the model's memory) to keep only the entries that look most important now, evicting the rest befor",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：KV cache compression、KV cache eviction；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11484v1",
+      "source": "arXiv",
+      "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
+      "authors": [
+        "MiniMax",
+        ":",
+        "Alan Shen",
+        "An Chen",
+        "Aonian Li",
+        "Baichuan Zhou",
+        "Bangwei Gong",
+        "Ben Yu",
+        "Binyan Xu",
+        "Binyang Jiang",
+        "Bohan Zhang",
+        "Boji Shan",
+        "Canyu Cai",
+        "Changhao Li",
+        "Changqing Yu",
+        "Chao Han",
+        "Chenchu Zhou",
+        "Cheng Wang",
+        "Cheng Zhong",
+        "Cheng Zhu",
+        "Chenghao An",
+        "Chengjun Xiao",
+        "Chengyi Yang",
+        "Chenhao Zhang",
+        "Chenxi Wang",
+        "Chenyang Zhang",
+        "Chenyu Fang",
+        "Chi Zhang",
+        "Chi Zhou",
+        "Chuan Lin",
+        "Chunfu Zhou",
+        "Chunhao Zhang",
+        "Chunhui Du",
+        "Chunyu Zhao",
+        "Congchao Guo",
+        "Da Chen",
+        "Deming Ding",
+        "Dianjun Sun",
+        "Didi Zhu",
+        "Dingyan Zhang",
+        "Dong Chen",
+        "Dongxu Yang",
+        "Dongyu Zhang",
+        "Fanchen Meng",
+        "Fangqi Zhou",
+        "Feilong Tang",
+        "Fei Yu",
+        "Feng Ge",
+        "Gaofeng Liu",
+        "Gengcan Chen",
+        "Gengxin Li",
+        "Guancheng Li",
+        "Guangzhe Zhang",
+        "Guanle Wang",
+        "Guodong Zheng",
+        "Hai Cheng",
+        "Haichao Zhu",
+        "Haimo Zhang",
+        "Haitao Chen",
+        "Han Ding",
+        "Han Ke",
+        "Han Wu",
+        "Hanbo Song",
+        "Hang Shu",
+        "Hanglong Lv",
+        "Hao Jiang",
+        "Hao Zhang",
+        "Haohai Sun",
+        "Haojie Tang",
+        "Haonan Lu",
+        "Haotian Zhang",
+        "Haoyu Sun",
+        "Haoyu Tang",
+        "Haoyu Wang",
+        "Haoze Wu",
+        "Hezijian Xiao",
+        "Hongji Wu",
+        "Houle Yang",
+        "Huiyang Li",
+        "Jiachen Yu",
+        "Jiahao Zhao",
+        "Jiahao Zheng",
+        "Jialong Li",
+        "Jian Zhang",
+        "Jianhang Cao",
+        "Jianhui Li",
+        "Jianlong Yue",
+        "Jiaqi Huang",
+        "Jiaqi Wang",
+        "Jiarong Zhao",
+        "Jiarui Song",
+        "Jiawei Wang",
+        "Jiayao Li",
+        "Jiayi Liu",
+        "Jiayuan Song",
+        "Jiayuan Xin",
+        "Jichuan Zhang",
+        "Jie Wang",
+        "Jihao Gu",
+        "Jin Zhang",
+        "Jin Zhu",
+        "Jing Mai",
+        "Jingbo Chen",
+        "Jingkai Zhou",
+        "Jingtao Wu",
+        "Jingxian Chen",
+        "Jingxin Li",
+        "Jingxuan Hou",
+        "Jingyang Li",
+        "Jingze Zhuang",
+        "Jinkai Hu",
+        "Jinyao Guo",
+        "Jitao Liu",
+        "Jize Guo",
+        "Junjie Yan",
+        "Jun Tao",
+        "Jun Zhang",
+        "Jun Zhu",
+        "Junbin Ruan",
+        "Junhao Xu",
+        "Junjie Sheng",
+        "Junxi Qian",
+        "Kaicheng Shi",
+        "Kaixin Wang",
+        "Kang Xu",
+        "Ke Yang",
+        "Kecheng Xiao",
+        "Kewei Li",
+        "Keyu Duan",
+        "Kun Wang",
+        "Le Han",
+        "Lei Wang",
+        "Leyi Pan",
+        "Lianfei Yu",
+        "Liang Qing",
+        "Lidong Wang",
+        "Lili Tang",
+        "Lin Li",
+        "Lin Yang",
+        "Lingyu Yang",
+        "Lisheng Huang",
+        "Liyuan Zhang",
+        "Long Liao",
+        "Lu Chen",
+        "Lu Zhang",
+        "Lunbin Zeng",
+        "Mengxin Liu",
+        "Ming Li",
+        "Ming Xu",
+        "Mingliang Tao",
+        "Minlong Zhou",
+        "Mo Gu",
+        "Nan Hu",
+        "Ningxin Chen",
+        "Peilin Zhu",
+        "Peipei Sun",
+        "Peiyin Zhu",
+        "Peng Gao",
+        "Peng Lai",
+        "Peng Yu",
+        "Pengfei Jiang",
+        "Pengfei Li",
+        "Penglin Li",
+        "Pengyu Zhao",
+        "Qidi Xu",
+        "Qihua Han",
+        "Qijian Tian",
+        "Qin Wang",
+        "Qingchuan Li",
+        "Qingxin Ran",
+        "Qingyang Liu",
+        "Qingyao Li",
+        "Qingyuan Tian",
+        "Quan Chen",
+        "Quanliang Chen",
+        "Qunhong Zeng",
+        "Rong Tian",
+        "Rui Dong",
+        "Rui Gao",
+        "Ruichen Shao",
+        "Ruifeng Li",
+        "Ruilin Hu",
+        "Ruitao Leng",
+        "Ruiwen Zhou",
+        "Ruize Zhang",
+        "Rungeng Qiu",
+        "Runyu He",
+        "Runzhe Zhan",
+        "Shanqi Liu",
+        "Shaobo Wang",
+        "Shaopu Song",
+        "Shengdi Zhou",
+        "Shidong Yang",
+        "Shijie Xie",
+        "Shiqi Zhou",
+        "Shuai Liu",
+        "Shun Yao",
+        "Shuwen Li",
+        "Sichen Li",
+        "Sicheng Pan",
+        "Simin Xiong",
+        "Siqian Fu",
+        "Songlin Wu",
+        "Songquan Zhu",
+        "Taiyuan Yang",
+        "Tao He",
+        "Tao Li",
+        "Taozhu Zhou",
+        "Tian Xie",
+        "Tiancheng Qin",
+        "Tianrun Liang",
+        "Tianrun Zhang",
+        "Tianshuo Han",
+        "Tianyi Li",
+        "Tianyi Xu",
+        "Tianyu Wang",
+        "Tiehu Peng",
+        "Tong Chen",
+        "Vito Zhang",
+        "Wei Li",
+        "Wei Liu",
+        "Weiduan Sang",
+        "Weiqi Xu",
+        "Weitao Li",
+        "Weiwei Chen",
+        "Weixiang Chen",
+        "Weiyu Cheng",
+        "Weiyuan Xu",
+        "Wenhui Gu",
+        "Wenming Ding",
+        "Xi Su",
+        "Xiancai Chen",
+        "Xiang An",
+        "Xiangjun Song",
+        "Xiangxin Meng",
+        "Xiangyuan Wang",
+        "Xianzhen Luo",
+        "Xiao Deng",
+        "Xiaobo Li",
+        "Xiaodong Han",
+        "Xiaolong Li",
+        "Xiaoxu He",
+        "Xiaoyu He",
+        "Xiaoyu Tan",
+        "Xihao Song",
+        "Xincheng Wen",
+        "Xingjian Wu",
+        "Xingyi Han",
+        "Xinhao Song",
+        "Xinyu Guan",
+        "Xirui Nie",
+        "Xiule Lin",
+        "Xuan Lu",
+        "Xuan Ouyang",
+        "Xue Zhang",
+        "Xuesen Cai",
+        "Xuhang Chen",
+        "Xun Zou",
+        "Xunhao Lai",
+        "Xutong Li",
+        "Yan Gong",
+        "Yan Ying",
+        "Yan Zhang",
+        "Yang Wang",
+        "Yang Xiang",
+        "Yang Xu",
+        "Yang Zhang",
+        "Yansi Li",
+        "Yansong Feng",
+        "Yanxi Wu",
+        "Yao Yao",
+        "Ye Tang",
+        "Yichen Wang",
+        "Yicheng Chen",
+        "Yicun Yang",
+        "Yifang Qin",
+        "Yige Lou",
+        "Yiheng Cao",
+        "Yikuan Tuo",
+        "Yilun Jin",
+        "Yiwei Yin",
+        "Yiwen Huang",
+        "Yixuan Diao",
+        "Yizheng Zhu",
+        "Yonghong Duan",
+        "Yongshuo Huang",
+        "Yu Gao",
+        "Yu Wang",
+        "Yuan Li",
+        "Yuanxiang Ying",
+        "Yuanzhe Shen",
+        "Yudong Pan",
+        "Yufan Feng",
+        "Yufeng Yang",
+        "Yuhao Li",
+        "Yuhuan Liu",
+        "Yulin Hu",
+        "Yulong Ao",
+        "Yunan Huang",
+        "Yunji Li",
+        "Yuntao Wen",
+        "Yunyi Huang",
+        "Yunze Wu",
+        "Yusen Lin",
+        "Yusu Hong",
+        "Yutao Xie",
+        "Yuwen Liao",
+        "Yuxiang Tang",
+        "Yuxin Chen",
+        "Yuxin Zhang",
+        "Yuxuan Chen",
+        "Yuxuan Sun",
+        "Yuze Wenren",
+        "Zaiyuan Wu",
+        "Zehao Li",
+        "Zekun Li",
+        "Zeliang Chu",
+        "Zerui Chen",
+        "Zetao Liang",
+        "Zeyu Gu",
+        "Zezhou Wang",
+        "Zhaibin Cui",
+        "Zhaohui Wang",
+        "Zhaohui Zhong",
+        "Zhaowu Pan",
+        "Zhaoxuan Liu",
+        "Zhen Gao",
+        "Zheng Huang",
+        "Zheng Pan",
+        "Zhengbo Jiao",
+        "Zhengmao Zhu",
+        "Zhengting Wu",
+        "Zhengyuan Peng",
+        "Zhenhua Fan",
+        "Zhenjie Hong",
+        "Zhennan Shen",
+        "Zhenzhen Wang",
+        "Zhi Shi",
+        "Zhi Zhang",
+        "Zhichao Xu",
+        "Zhihang Lin",
+        "Zhihao Liang",
+        "Zhihao Luo",
+        "Zhikai Lei",
+        "Zhilin Wang",
+        "Zhishuai Zhang",
+        "Zhitao He",
+        "Zhiwang Shi",
+        "Zhiwei He",
+        "Zhixuan Li",
+        "Zhiyi Wan",
+        "Zhiyuan Liu",
+        "Zhongyuan Li",
+        "Zichen Wen",
+        "Zihang Ma",
+        "Zijia Wu",
+        "Zijian Zhou",
+        "Zijun Sun",
+        "Zishan Huang",
+        "Ziyao Ren",
+        "Zuhao Zhang"
+      ],
+      "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency -- on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.",
+      "published": "2026-12-07T16:59:01Z",
+      "updated": "2026-12-07T16:59:01Z",
+      "paper_url": "http://arxiv.org/abs/2612.11484v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11484v1",
+      "categories": [
+        "cs.AI"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.427,
+          "level": "medium",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：sparse attention",
+          "keyword_hits": [
+            "sparse attention"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.427,
+        "level": "medium",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.AI"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11204v1",
+      "source": "arXiv",
+      "title": "Learn to Drive, Then Drive to Learn: Re-Querying World-Model Experts for One Closed-Loop Policy",
+      "authors": [
+        "Yuhang Zhang",
+        "Shiyu Fang",
+        "Chengkai Xu",
+        "Yiming Cui",
+        "Jiaqi Liu",
+        "Peng Hang",
+        "Jian Sun"
+      ],
+      "summary": "Learning-based driving policies are commonly trained offline on expert demonstrations. Yet in closed-loop deployment, small action errors at each step will accumulate and eventually lead to states outside the expert data distribution. As such offline demonstrations cannot provide the policy with corrective labels in learner-induced states, a direct remedy is training the final policy online. However, training under sparse, delayed feedback and distinct reward structures is costly in practice. We therefore separate exploration from deployment, proposing Wander, a train-distill-adapt framework. Wander trains interactive scenario experts with world-model reinforcement learning, distills their soft action distributions into a unified Transformer-MoE policy that acts from bounded observation histories, and adapts it through On-Policy Distillation (OPD) by relabeling student-induced closed-loop trajectories with fresh expert action distributions. Across all three stages, Wander encodes the traffic prior that static road context conditions dynamic agent behavior. This factorization structures expert imagination, guides the unified student's MoE routing, and assists the student's further adaptation. On five interactive CARLA tasks, offline distillation achieves 76.8% mean success; OPD raises this to 90.4%, whereas continued offline distillation under matched updates drops to 68.5%.",
+      "published": "2026-12-07T14:38:40Z",
+      "updated": "2026-12-07T14:38:40Z",
+      "paper_url": "http://arxiv.org/abs/2612.11204v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11204v1",
+      "categories": [
+        "cs.RO",
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.427,
+          "level": "medium",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG、cs.RO",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.427,
+        "level": "medium",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Learning-based driving policies are commonly trained offline on expert demonstrations.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.40952v1",
       "source": "arXiv",
       "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
@@ -10203,6 +11158,107 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10559v1",
+      "source": "arXiv",
+      "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+      "authors": [
+        "Hongyu Yan",
+        "Jiahang Cao",
+        "Hang Lai",
+        "Hangjun Ye",
+        "Tao Kong",
+        "Xinghang Li",
+        "Yadong Mu"
+      ],
+      "summary": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks. A substantial sim-to-real gap limits the transfer of policies trained in physics-based simulators. To address these challenges, we introduce LinearEWM, a video world model that acts as a fast, closed-loop simulator for robot manipulation. Given a sequence of end-effector poses and gripper states, it predicts what the head camera and the two wrist cameras will see next. Our robot action positional embedding RPE encodes dual-wrist poses using per-token ray-coordinate transforms with linear complexity. Multiview Plücker encodes robot actions as dense ray fields aligned with the head and wrist views and injects the resulting features as per-token residuals. Together, these encodings form Unified Robot Action Encoding URAE, a lightweight adapter (0.2x the backbone parameters) that conditions a pretrained video transformer on robot actions. Furthermore, LinearEWM pairs the hybrid-attention Sana Video 2.0 backbone with four-step distillation for closed-loop video generation. On the official TriWorldBench benchmark for video generation quality, LinearEWM achieves the state-of-the-art score. We also validate LinearEWM as a simulator for improving downstream robot policies. Policies trained on its generated videos gain 26.5 points on RoboTwin (from 71.5% to 98.0%) and 8.7 points on LIBERO (from 88.1% to 96.8%) over their SFT baselines. Finally, real-robot experiments show that a policy trained on LinearEWM rollouts achieves improvements comparable to one trained on real-robot data.",
+      "published": "2026-12-07T07:56:46Z",
+      "updated": "2026-12-07T07:56:46Z",
+      "paper_url": "http://arxiv.org/abs/2612.10559v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10559v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.412,
+          "level": "low",
+          "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "video world model",
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.236,
+          "level": "low",
+          "reason": "关键词命中：video generation、video transformer",
+          "keyword_hits": [
+            "video generation",
+            "video transformer"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.188,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.412,
+        "level": "low",
+        "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.RO",
+        "keyword_hits": [
+          "video world model",
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Robot policy learning requires extensive interaction, yet exploration on physical hardware is costly and poses safety risks.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video world model、world model；arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.01823v1",
       "source": "arXiv",
       "title": "Dual-Band Attention: Efficient LLM Inference With Lightweight Block Sparsity Estimation",
@@ -10695,6 +11751,224 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10470v1",
+      "source": "arXiv",
+      "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+      "authors": [
+        "Ziyao Zeng",
+        "Xinlei Yu",
+        "Yipeng Gao",
+        "Zeqing Wang",
+        "Xiatao Sun",
+        "Hao Wang",
+        "Shenyuan Gao",
+        "Ziyu Guo",
+        "Yuan Tian",
+        "Zihan Wang",
+        "Fengyu Yang",
+        "Renrui Zhang",
+        "Yunhao Ge",
+        "Heather Culbertson",
+        "Daniel Rakita"
+      ],
+      "summary": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce. We present RoboCodeVerse, which generates simulation-ready articulated assets through 3D coding. A coding model writes each asset as a program, while a physics simulator verifies its operability and provides quantitative feedback for iterative refinement. Removing the simulator from the generation loop reduces the asset verification rate from 51.0% to 7.5%. Because each asset is a program with known parts and joints, it also provides supervision for robot learning. First, we train point-cloud manipulation policies using simulator-labeled grasps and part motions. As the asset library scales from 10 to 10,000 objects, success rates increase from 20.5% to 58.1% on held-out RoboCasa fixtures and from 3.1% to 50.6% on PartNet-Mobility objects. Under matched training budgets, policies trained on our assets match or outperform those trained on existing asset libraries and transfer zero-shot to a real robot. Second, we use the program-defined articulation and task regions to generate demonstrations with MimicGen for fine-tuning the vision-language-action model $π_{0.5}$. Its success rate increases from 15.8% to 45.4% as the number of generated assets per task grows from 10 to 100. Across both settings, scaling the number of simulation-verified assets improves robot manipulation.",
+      "published": "2026-12-07T07:01:27Z",
+      "updated": "2026-12-07T07:01:27Z",
+      "paper_url": "http://arxiv.org/abs/2612.10470v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10470v1",
+      "categories": [
+        "cs.RO",
+        "cs.AI",
+        "cs.CV",
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.406,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG、cs.RO",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.406,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Robots can learn manipulation in simulation, but articulated assets suitable for robotic interaction remain scarce.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.AI、cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11463v1",
+      "source": "arXiv",
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "authors": [
+        "Muxi Diao",
+        "Lele Yang",
+        "Jiankang Chen",
+        "Bin Wen",
+        "Jiapeng Chen",
+        "Yulong Chen",
+        "Haonan Fan",
+        "Kaiyu Jiang",
+        "Yingxin Li",
+        "Changyi Liu",
+        "Xinwei Long",
+        "Na Nie",
+        "Yijie Nie",
+        "Jianxiong Wang",
+        "Qingliu Wu",
+        "Yu Xia",
+        "Qi Zhang",
+        "Tianke Zhang",
+        "Xuanyu Zheng",
+        "Lingzhi Zhou",
+        "Tingting Gao",
+        "Chengru Song"
+      ],
+      "summary": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-frame bidirectional interaction with strict cross-frame causality: Kimi Delta Attention (KDA) propagates long-range temporal context through a fixed-size recurrent state, while Mixture-of-Time Attention (MoTA) provides direct access to bounded recent neighborhoods, backed by continuous-time encoding and bespoke hardware-efficient kernels. Pretrained in two stages---first on 20B image-text pairs, then on 5B image-text and 1M-hour video-text data (captions and QA)---CausalViT serves as a standalone, transferable visual backbone. To further cut downstream LLM prefill cost, we pair it with PatchSelector, a query-independent sparse token selector over CausalViT's contextualized features, and dense-to-sparse on-policy distillation (D2S-OPD). Under fair comparisons, CausalViT surpasses mainstream vision encoders across image retrieval, image understanding (+3.40 average), and frozen-encoder long-video benchmarks, while PatchSelector removes 60%-75% of visual tokens with near-lossless accuracy and delivers a 2.23x LLM prefill speedup at 256K context. These results establish CausalViT as a scalable, drop-in causal vision backbone for image understanding, hour-long video reasoning, live video streams, and multi-turn multimodal agents.",
+      "published": "2026-12-07T16:52:05Z",
+      "updated": "2026-12-07T16:52:05Z",
+      "paper_url": "http://arxiv.org/abs/2612.11463v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11463v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.396,
+          "level": "low",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.396,
+        "level": "low",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.33861v1",
       "source": "arXiv",
       "title": "OmniMeld: Enhancing Audio-Visual Understanding via Multi-Teacher On-Policy Distillation",
@@ -10795,6 +12069,97 @@
       "first_seen_at": "2026-11-26T04:01:33.928467+00:00",
       "last_seen_at": "2026-11-26T04:01:33.928467+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.10888v1",
+      "source": "arXiv",
+      "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+      "authors": [
+        "Yuanhong Zheng"
+      ],
+      "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end text-to-pixel editors entangle spatio-temporal planning with pixel synthesis, impeding multi-step motion and 3D physical changes from text alone. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video conditioning a pretrained video generator for photorealistic, source-consistent synthesis. Rather than reconstructing full 3D scenes, which is redundant and cost-prohibitive for source-grounded editing, we leverage the source video's invariant appearance to model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline cutting proxy cost over 20x below full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on temporal, and zero-shot by 45.8% on reasoning and 25.1% on reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. Rather than scaling multi-domain corpora per task, our results point to a modular paradigm where low-cost 3D programs handle open-world planning and a video generator learns general structural rendering once.",
+      "published": "2026-12-07T11:47:50Z",
+      "updated": "2026-12-07T11:47:50Z",
+      "paper_url": "http://arxiv.org/abs/2612.10888v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10888v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.384,
+          "level": "low",
+          "reason": "关键词命中：video editing；arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": [
+            "video editing"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.344,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_generation",
+        "topic_name": "Video Generation",
+        "score": 0.384,
+        "level": "low",
+        "reason": "关键词命中：video editing；arXiv 分类重合：cs.AI、cs.CV",
+        "keyword_hits": [
+          "video editing"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video editing；arXiv 分类重合：cs.AI、cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.02077v1",
@@ -11876,6 +13241,108 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.11222v1",
+      "source": "arXiv",
+      "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+      "authors": [
+        "Hyunwook Choi",
+        "Jungho Lee",
+        "Hyunsung Kim",
+        "Dahyun Chung",
+        "Geon Yeong Park",
+        "Seungryong Kim",
+        "Jin-Hwa Kim",
+        "Dongyoon Han",
+        "Sangdoo Yun"
+      ],
+      "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
+      "published": "2026-12-07T14:49:11Z",
+      "updated": "2026-12-07T14:49:11Z",
+      "paper_url": "http://arxiv.org/abs/2612.11222v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11222v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.381,
+          "level": "low",
+          "reason": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model",
+            "driving world model"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.381,
+        "level": "low",
+        "reason": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "world model",
+          "driving world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.33886v1",
       "source": "arXiv",
       "title": "DeltaRAE: Derivative Tokenization for Long Video Generation",
@@ -12607,6 +14074,98 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.11251v1",
+      "source": "arXiv",
+      "title": "Cross-Token Linear Adapter Modules for Efficient Text-to-Image Finetuning of Diffusion Transformers",
+      "authors": [
+        "Aryan Das",
+        "Rini Smita Thakur",
+        "Vinod K. Kurmi",
+        "Vinay Kumar Verma"
+      ],
+      "summary": "Text-to-Image generation has evolved from GAN-based approaches to diffusion models, with Diffusion Transformers (DiTs) emerging as efficient alternatives to U-Net architectures. Despite their promise, parameter and computation efficient adaptation methods for DiTs remain underexplored, with LoRA-based adapters trailing full finetuning in our experiments. We address these limitations by introducing Cross-Token Linear Adapter Modules (CLAM), a plug-and-play framework compatible with any DiT backbone that enables efficient finetuning while preserving image quality. Building on principles from Linear Attention, CLAM adds a cross-token memory updated with the Gated Delta Rule, where each write corrects the memory by its own prediction error. We further propose Progressive Correction Guidance (PCG), which applies the same error correction across depth by reading the noise estimate of each late block through the model's fixed output head, adding no parameters. With it, CLAM at 12 sampling steps outperforms full finetuning at 20 steps in FID on all five datasets, a 40% reduction in denoising steps. Across five datasets, with three training runs each, CLAM achieves the best FID and CLIP Score against nine parameter-efficient baselines and full finetuning while training only 0.77% of the backbone's parameters, validating its efficacy for efficient DiT adaptation.",
+      "published": "2026-12-07T15:04:55Z",
+      "updated": "2026-12-07T15:04:55Z",
+      "paper_url": "http://arxiv.org/abs/2612.11251v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11251v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "seed_topic": "sparse_attention",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：linear attention；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "linear attention"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.375,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.AI、cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Text-to-Image generation has evolved from GAN-based approaches to diffusion models, with Diffusion Transformers (DiTs) emerging as efficient alternatives to U-Net architectures.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.AI、cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.41446v1",
       "source": "arXiv",
       "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
@@ -13069,6 +14628,101 @@
       "first_seen_at": "2026-10-28T01:03:33.960936+00:00",
       "last_seen_at": "2026-10-28T01:03:33.960936+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11205v1",
+      "source": "arXiv",
+      "title": "SAIL-RL: Supervising Diffusion Reinforcement Learning with Agents in the Loop",
+      "authors": [
+        "Junyi Wu",
+        "Yuchao Gu",
+        "Junyu Chen",
+        "Wenhang Ge",
+        "Song Han",
+        "Han Cai"
+      ],
+      "summary": "Diffusion reinforcement learning (RL) improves image generation during post-training by using reward feedback to correct generation errors and enhance visual quality. Prior work has largely focused on reward models and optimization algorithms, while often relying on fixed, handcrafted training prompts and scoring criteria. Static supervision falls behind when training tasks no longer expose the model's errors or rubrics fail to distinguish them. To bridge this gap, we introduce SAIL-RL, a training-time harness for diffusion RL that uses rollout feedback to adapt training prompts and rubrics to the model's evolving weaknesses. To achieve this, SAIL-RL co-evolves Prompt Skills and Rubric Skills, reusable strategies for task construction and evaluation. The agent reviews groups of generated images alongside their question-level scores to decide which requirements future prompts should emphasize and which errors their rubrics should penalize. Experiments on FLUX.2 and Z-Image show that SAIL-RL consistently outperforms RL with fixed, handcrafted prompts and rubrics throughout training. With the same RL optimization algorithm, SAIL-RL achieves higher final scores on FLUX.2 than fixed supervision on both CVTG word accuracy (59.53 vs. 41.73) and GenEval2 GM (39.92 vs. 36.10), highlighting the potential of incorporating agents into the RL post-training loop.",
+      "published": "2026-12-07T14:40:35Z",
+      "updated": "2026-12-07T14:40:35Z",
+      "paper_url": "http://arxiv.org/abs/2612.11205v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11205v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "diffusion_rl",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.372,
+          "level": "low",
+          "reason": "关键词命中：diffusion reinforcement learning；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "diffusion reinforcement learning"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.372,
+        "level": "low",
+        "reason": "关键词命中：diffusion reinforcement learning；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "diffusion reinforcement learning"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Diffusion reinforcement learning (RL) improves image generation during post-training by using reward feedback to correct generation errors and enhance visual quality.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：diffusion reinforcement learning；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.01782v1",
@@ -13541,6 +15195,301 @@
       "first_seen_at": "2026-12-01T10:32:17.643070+00:00",
       "last_seen_at": "2026-12-01T10:32:17.643070+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11333v1",
+      "source": "arXiv",
+      "title": "StreamAPD: Self-Improving Offline Video LLMs for Online Interaction via Agentic Policy Distillation",
+      "authors": [
+        "Hongbo Liu",
+        "Peixian Chen",
+        "Kai Zou",
+        "Dian Zheng",
+        "Xiaozhe Li",
+        "Zican Hu",
+        "Peiyuan Zhang",
+        "Mengdan Zhang",
+        "Sihan Liu",
+        "Wei Liu",
+        "Weibo Gu",
+        "Shengjie Zhao"
+      ],
+      "summary": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements. However, their performance in streaming video interaction has noticeably stagnated. We attribute this discrepancy to two major gaps. First, the temporal scope required by a streaming query frequently misaligns with the global context assumed in offline settings; we define this as Intent Mismatch. Second, offline-trained models inherently lack the ability to remain silent when appropriate; we define this as Proactive Mismatch. To bridge both gaps, we first introduce StreamAgent, a training-free agentic framework that guides offline MLLMs to focus on current frames before retrieving earlier evidence on demand, and to actively control when to respond. While StreamAgent brings broad gains without training, its multi-step pipeline requires extra computation and remains susceptible to errors in intermediate frame selection and response filtering. To address this, we propose StreamAPD, a single-stage, self-supervised agentic policy distillation paradigm. By using StreamAgent built on the same base model as a teacher, StreamAPD internalizes this multi-step behavior directly into the model weights for end-to-end inference. Experiments across nine streaming benchmarks and three MLLM backbones show that StreamAPD matches or surpasses StreamAgent and existing online MLLMs while preserving the models' offline video understanding capabilities, achieving broad and substantial gains across streaming perception, memory, and proactive interaction (e.g., up to +13.13 points in Overall score and +28.40 points on StreamingBench Proactive).",
+      "published": "2026-12-07T15:45:40Z",
+      "updated": "2026-12-07T15:45:40Z",
+      "paper_url": "http://arxiv.org/abs/2612.11333v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11333v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.353,
+          "level": "low",
+          "reason": "关键词命中：policy distillation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.353,
+        "level": "low",
+        "reason": "关键词命中：policy distillation；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Video understanding has become a standard capability for mainstream Multimodal Large Language Models (MLLMs), improving rapidly with their iterative advancements.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：policy distillation；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10496v1",
+      "source": "arXiv",
+      "title": "EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning",
+      "authors": [
+        "Run Ling",
+        "Jing Wang",
+        "Jian Lu",
+        "Ao Ma",
+        "Ke Cao",
+        "Wei Feng",
+        "Zhanjie Zhang",
+        "Hao Wang",
+        "Jinghe Hu",
+        "Guibing Guo"
+      ],
+      "summary": "Recent advances in video generation have achieved remarkable visual fidelity in open-domain scenarios. However, e-commerce visual effects (EVF) videos introduce commercial constraints beyond visual realism, requiring persistent product identity, stable text rendering, and coherent yet persuasive motion design. These constraints reveal a mismatch between reconstruction-based training objectives and the multi-dimensional requirements of EVF videos, which cannot be fully addressed by supervised fine-tuning alone. We present EVFGen, a reinforcement learning framework for enhancing e-commerce visual effects in video generation. The key idea is to model commercial video quality through a set of human-aligned reward components. Specifically, we introduce three complementary rewards: $\\textit{Identity Consistency Score}$ to quantify temporal product fidelity, $\\textit{Visual Text Score}$ to measure text accuracy and stability, and $\\textit{Creativity Coherence Score}$ to evaluate visual narrative evolution under commercial constraints. These reward components jointly characterize the core dimensions of EVF and provide direct optimization signals without training an additional reward model. We integrate them into a Group Relative Policy Optimization (GRPO) framework, enabling stable and scalable policy updates for diffusion-based video models. Extensive experiments show that EVFGen improves product consistency, text stability, and creative coherence while preserving general visual quality. Human studies further validate the alignment between the proposed rewards and user preferences, demonstrating the effectiveness of reward-driven optimization for real-world e-commerce video generation.",
+      "published": "2026-12-07T07:25:44Z",
+      "updated": "2026-12-07T07:25:44Z",
+      "paper_url": "http://arxiv.org/abs/2612.10496v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10496v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.353,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_generation",
+        "topic_name": "Video Generation",
+        "score": 0.353,
+        "level": "low",
+        "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "video generation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Recent advances in video generation have achieved remarkable visual fidelity in open-domain scenarios.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video generation；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10382v1",
+      "source": "arXiv",
+      "title": "Counterfactual Reward Learning for Autonomous Driving",
+      "authors": [
+        "Eray Çakar",
+        "Shadi Hamdan",
+        "Jiazhi Yang",
+        "Tianyu Li",
+        "Hongyang Li",
+        "Fatma Güney"
+      ],
+      "summary": "Assessing the quality of driving behavior is a key capability for autonomous driving. Existing methods are typically designed in simulation and rely on privileged information, making them inapplicable to real-world driving videos. Recent work infers rewards from videos as a byproduct of video prediction, but such models often conflate inherent uncertainty with undesirable behavior. To ensure robustness across a wide range of driving behaviors, from expert maneuvers to traffic violations and collisions, we construct Counterfactual CARLA (COCA), a dataset of counterfactual driving scenarios in CARLA. Using COCA, we train a reward prediction model (RELACS) that scores driving behavior directly from visual observations without relying on privileged information or future prediction. Despite being trained on synthetic data, RELACS generalizes well to real-world driving scenarios and proves practically useful for data curation by effectively identifying high-quality subsets that preserve downstream driving performance.",
+      "published": "2026-12-07T05:44:53Z",
+      "updated": "2026-12-07T05:44:53Z",
+      "paper_url": "http://arxiv.org/abs/2612.10382v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10382v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.353,
+          "level": "low",
+          "reason": "关键词命中：video prediction；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video prediction"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.353,
+        "level": "low",
+        "reason": "关键词命中：video prediction；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "video prediction"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Assessing the quality of driving behavior is a key capability for autonomous driving.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video prediction；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.01998v1",
@@ -15179,6 +17128,106 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.11319v1",
+      "source": "arXiv",
+      "title": "VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures",
+      "authors": [
+        "Yihan Su",
+        "Yuhao Quan",
+        "Xiaoyu Xiao",
+        "Haoran Zhang",
+        "Xubo Yang",
+        "Tao Huang",
+        "Wei Li"
+      ],
+      "summary": "Recent video generation and world models can synthesize visually compelling futures, yet their ability to capture real-world physics remains unclear. Existing physics evaluations largely rely on hand-crafted rules or learned judges, requiring the evaluator to infer what should physically happen. We introduce VidPhysOracle, a benchmark and physically grounded video dataset that evaluates generated futures against oracle trajectories produced by physical simulation. Rather than asking whether a video merely looks physically plausible, VidPhysOracle measures how closely its dynamics match a known physical evolution. The dataset covers diverse rigid-body, deformable/soft-body, and fluid systems with controlled initial conditions and corresponding simulated futures. To reduce the simulation-to-real visual gap, we construct physics-preserving photorealistic videos through appearance transformation while retaining the underlying geometry and motion. We further introduce a reference-based unified physical consistency score to quantify dynamic agreement beyond pixel-level similarity, and benchmark seven representative open-source video and world models under identical initial conditions. Beyond evaluation, VidPhysOracle provides physically valid future trajectories for physics-aware fine-tuning and post-training, enabling existing video models to improve physical consistency. Overall, VidPhysOracle offers a unified framework for evaluating, diagnosing, and improving the physical capabilities of video world models.",
+      "published": "2026-12-07T15:36:42Z",
+      "updated": "2026-12-07T15:36:42Z",
+      "paper_url": "http://arxiv.org/abs/2612.11319v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11319v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.35,
+          "level": "low",
+          "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video world model",
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.35,
+        "level": "low",
+        "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "video world model",
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Recent video generation and world models can synthesize visually compelling futures, yet their ability to capture real-world physics remains unclear.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.41524v1",
       "source": "arXiv",
       "title": "GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation",
@@ -15580,6 +17629,106 @@
       "first_seen_at": "2026-11-24T05:48:39.262929+00:00",
       "last_seen_at": "2026-11-24T05:48:39.262929+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.10628v1",
+      "source": "arXiv",
+      "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
+      "authors": [
+        "Runguo Li",
+        "Zhixuan Liang",
+        "Xuhan Sheng",
+        "Hongye Yang",
+        "Dezhen Lu",
+        "Chuangqi Li",
+        "Fei Shen",
+        "Chuang Yang",
+        "Xiaoshuai Hao",
+        "Li Zhang"
+      ],
+      "summary": "Video generation is increasingly served by distilled students---few-step and autoregressive models that produce a clip in a handful of network calls---yet the training-free accelerators deployed on them, from feature caches to sparse attention, were designed and calibrated on 30--50-step teachers. Whether these accelerators survive distillation has so far been assumed rather than measured. We introduce StudentProbe, to our knowledge the first protocol that measures each student against its own teacher under controlled conditions: at matched noise level, on the states the student actually visits and on one GPU type, with predictions registered before held-out tests on a new family, scale, prompt set and GPU. Recent work concludes that distillation leaves little redundancy or sparsity to exploit; StudentProbe shows the opposite at the level of the network: students keep their teachers' attention concentration and features. What changes is the sampling grid, whose few wide steps remove step-to-step redundancy and amplify early errors, and the system, where the decoder and the attention kernel now cap the gain. This single picture explains why cache signals calibrated on teachers mis-rank the steps a student can skip, and why block-sparse attention over position blocks, even with oracle selection or compensation, drifts further than running one step fewer at equal latency. StudentProbe replaces teacher-side calibration with a few minutes of measurement on the student that predicts the speedup and the lowest-drift skip positions; guided by it, released components set a reference point of 2.5--3.5$\\times$ end to end on four students, at a measured cost in motion (all four) and aesthetics (three) on untouched prompts. We will release StudentProbe and its full registration record.",
+      "published": "2026-12-07T08:53:29Z",
+      "updated": "2026-12-07T08:53:29Z",
+      "paper_url": "http://arxiv.org/abs/2612.10628v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10628v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.344,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.321,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：sparse attention；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "sparse attention"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.344,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV、cs.LG",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Video generation is increasingly served by distilled students---few-step and autoregressive models that produce a clip in a handful of network calls---yet the training-free accelerators deployed on them, from feature caches to sparse attention, were designed and calibrated on 30--50-step teachers.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.40678v1",
@@ -16529,6 +18678,198 @@
       "first_seen_at": "2026-11-26T04:01:33.928467+00:00",
       "last_seen_at": "2026-11-26T04:01:33.928467+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11022v1",
+      "source": "arXiv",
+      "title": "State-Assisted Guidance for Efficient Visual Reinforcement Learning",
+      "authors": [
+        "Xiaosong Jing",
+        "Zeyu Wang",
+        "Xin Li",
+        "Jiamu Liu"
+      ],
+      "summary": "Visual reinforcement learning often suffers from poor sample efficiency because extracting control-relevant features from high-dimensional images is difficult. Simulator-provided physical state vectors can support training even when the deployed policy must act from images alone. We propose State-Assisted Guidance for Efficient visual reinforcement learning (SAGE), which uses these vectors to improve visual representation and policy learning. Asymmetric contrastive learning aligns visual features with state features, while auxiliary dynamics and reward prediction regularize both encoders. A jointly trained state-based teacher provides action targets for policy distillation and value targets for a separate visual critic. SAGE progressively increases the visual student's share of environment interaction, reducing the distribution mismatch between teacher-assisted data collection and vision-only deployment. Experiments on the DeepMind Control Suite, Meta-World, and Adroit show improved sample efficiency and final performance over the evaluated visual reinforcement learning baselines. Comparisons with state-assisted methods and component ablations support the coordinated use of representation, action, and value guidance with progressive policy handover. Only the image encoder and visual actor are required at evaluation time.",
+      "published": "2026-12-07T13:12:46Z",
+      "updated": "2026-12-07T13:12:46Z",
+      "paper_url": "http://arxiv.org/abs/2612.11022v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11022v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.321,
+          "level": "low",
+          "reason": "关键词命中：policy distillation；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.321,
+        "level": "low",
+        "reason": "关键词命中：policy distillation；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Visual reinforcement learning often suffers from poor sample efficiency because extracting control-relevant features from high-dimensional images is difficult.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：policy distillation；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10326v1",
+      "source": "arXiv",
+      "title": "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
+      "authors": [
+        "Zezhi Liu",
+        "Hongjin Chen",
+        "Jingwen Sun",
+        "Shaojie Ren",
+        "Peiyan Tu",
+        "Chen Gao",
+        "Xin Jin",
+        "Zhibo Chen"
+      ],
+      "summary": "Robots must satisfy coupled spatial and temporal requirements as they navigate indoor spaces and manipulate objects. Code world models render simulated robot actions into realistic videos for policy learning and evaluation, yet a physically valid trajectory can still produce a misleading demonstration if rendering alters the event that called for an action. We introduce the Spatiotemporal Code World Model (ST-CWM), which uses one bounded task specification to select robot controls, condition video generation, and audit the finished video. ST-CWM binds predicates to scene entities, checks temporal clauses during control search, records event clocks during execution, and clamps unoccluded space-time latent cells inside a frozen video generator. On two navigation layouts, parsing instructions into bounded specifications and solving satisfied all five signal histories on 23/24 tasks versus 13/24 for direct selection (11/12 versus 1/12 on late windows). Across 24 kitchen pot poses sharing identical endpoints, fitted planning solved 21/24 single-visit and 23/24 double-visit tasks (44 total), while only 5/24 double-visit tasks succeeded on held-out replay due to re-grasp drift. Rendering the 44 solved plans into 88 paired 664-frame videos showed zero net gain from activity-timed text over heat-state text on persistent stove glow (27/44 each). Clamping visible surface latents raised joint signal-and-response fidelity from 10/24 to 19/24 and on-time coil cooling from 19/24 with matched event text alone to 24/24. Across twelve paired seeds, shifting the requested cooling time by one second delayed visible cooling by 22 to 26 frames against a 24-frame target, with a mean absolute error of 1.33 frames.",
+      "published": "2026-12-07T04:39:16Z",
+      "updated": "2026-12-07T04:39:16Z",
+      "paper_url": "http://arxiv.org/abs/2612.10326v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10326v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.321,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：video generation",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.321,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Robots must satisfy coupled spatial and temporal requirements as they navigate indoor spaces and manipulate objects.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.02428v1",
@@ -18305,6 +20646,559 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10827v1",
+      "source": "arXiv",
+      "title": "NFL-World: A Multimodal World Model for Understanding American Football Plays",
+      "authors": [
+        "Haisen Kang",
+        "Chen Xu",
+        "Michael J. Lopez",
+        "Ronald Yurko",
+        "Chenyan Xiong"
+      ],
+      "summary": "We introduce NFL-World, a multimodal world model for American football that learns compact, predictive game-state representations from synchronized video and player tracking. NFL-World first learns modality-specific representations through temporal prediction and compresses them into latent tokens. It then interleaves these tokens in a causal transformer trained to predict successive modality representations, integrating player interactions and visual context into a shared predictive state. Experiments show that NFL-World achieves the best overall performance among the evaluated methods in play classification, similar-play retrieval, and player-motion forecasting. Further analyses show that video complements tracking to improve tactical understanding, retrieval, and long-horizon forecasting, and that compression substantially reduces fusion computation without sacrificing play-understanding performance.",
+      "published": "2026-12-07T10:55:06Z",
+      "updated": "2026-12-07T10:55:06Z",
+      "paper_url": "http://arxiv.org/abs/2612.10827v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10827v1",
+      "categories": [
+        "cs.LG",
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_generation",
+        "topic_name": "Video Generation",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV、cs.LG",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We introduce NFL-World, a multimodal world model for American football that learns compact, predictive game-state representations from synchronized video and player tracking.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10796v1",
+      "source": "arXiv",
+      "title": "UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views",
+      "authors": [
+        "Tingjun Li",
+        "He Guan",
+        "Yuxi Wang",
+        "Guoqiang Zhong",
+        "Zhaoxiang Zhang"
+      ],
+      "summary": "Jointly generating novel-view appearance, geometry, and semantic maps from sparse calibrated RGB observations remains underexplored. We present UniScene, a unified generative framework that models these properties as visual modalities in a shared latent canvas. We use the frozen encoder of a pretrained video generative model to independently map RGB images, color encoded relative depth maps, and palette encoded semantic maps into a common latent space. Their latents are spatially concatenated and jointly denoised by a LoRA adapted video diffusion Transformer. Dense DINOv3 features from observed views provide observation visual conditioning through a dedicated cross-attention pathway, while ground truth depth establishes cross view surface correspondences for multi-modal consistency during training. At inference, the pretrained generative model's decoder reconstructs all three modalities from the generated latents. RGB is recovered directly, while deterministic inverse color mappings recover relative depth values and semantic labels from the decoded geometry and semantic maps, without separate task specific prediction heads. On ScanNet, UniScene achieves 21.18\\,dB target-view PSNR, 55.89\\% target-view mIoU, and 0.061 target-view geometry AbsRel using per view ground truth median alignment, outperforming prior state-of-the-art methods on most metrics. Follow us at https://tingtingpius.github.io/Uniscene.",
+      "published": "2026-12-07T10:32:48Z",
+      "updated": "2026-12-07T10:32:48Z",
+      "paper_url": "http://arxiv.org/abs/2612.10796v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10796v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Jointly generating novel-view appearance, geometry, and semantic maps from sparse calibrated RGB observations remains underexplored.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10531v1",
+      "source": "arXiv",
+      "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+      "authors": [
+        "Ruoliu Yang",
+        "Baiang Li",
+        "Xin Lin",
+        "Wei Xiong",
+        "Felix Heide"
+      ],
+      "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop, against 0.23,s in the real videos. Five open-source models show three further failures: Inertia, ignoring opposite prompts; Confabulation, inventing hands or objects; and Entanglement, coupling camera and object motion. We attribute all four to one missing decision: no component explicitly decides which object moves and where it goes. MoPlan makes this decision before generating pixels. Stage 1 predicts a motion plan: the displacement of every first-frame object over four seconds in first-frame coordinates without camera motion. It learns from measured real motion, simulated motion and counterfactual pairs in which only the text decides which object moves. Stage 2 fine-tunes a video generator to follow measured plans, and Stage 3 adapts it to predicted plans with a trajectory reward. Under the same generation protocol, MoPlan cuts the half-fall time of Wan2.2-I2V-A14B from 1.60,s to 0.28,s and raises its Physics-IQ Verified score from 31.8 to 41.4, the highest among the methods we compare. It also improves \\wanA on RigidBench and leads Morpheus in physical invariance (0.781).",
+      "published": "2026-12-07T07:44:10Z",
+      "updated": "2026-12-07T07:44:10Z",
+      "paper_url": "http://arxiv.org/abs/2612.10531v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10531v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.299,
+          "level": "low",
+          "reason": "关键词命中：video generation、image-to-video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation",
+            "image-to-video generation"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10446v1",
+      "source": "arXiv",
+      "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+      "authors": [
+        "Howard Xiao",
+        "Weiwei Wu",
+        "Gordon Wetzstein"
+      ],
+      "summary": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law spectra of images and videos suggest that diffusion models resolve coarse low-frequency structure early in denoising, with attention increasingly localized as high-frequency details emerge. We propose Coarse-to-Sparse (C2S) Diffusion, a principled framework that accelerates diffusion models by progressively increasing resolution and localizing attention during denoising. To this end, we use the model's power spectrum to determine spatiotemporal coarse and sparse schedules with only two hyperparameters. C2S accelerates pre-trained diffusion models training-free by up to 12.8x on images, 7.6x on videos, and 86.6x with few-step distillation, generating faster than one base-model denoising step while maintaining high generation quality. It also accelerates world-action models while maintaining success rate, improves quality and efficiency with post-training, and supports pre-training with an order of magnitude less compute.",
+      "published": "2026-12-07T06:46:34Z",
+      "updated": "2026-12-07T06:46:34Z",
+      "paper_url": "http://arxiv.org/abs/2612.10446v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10446v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10366v1",
+      "source": "arXiv",
+      "title": "SemWM: Data-Efficient Streaming World Models with Semantic Action Priors",
+      "authors": [
+        "Yuyao Li",
+        "Ziyang Zhang",
+        "Yubin Jing",
+        "Haofan Wang",
+        "Yichen Gong"
+      ],
+      "summary": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch. Meanwhile, converting an offline model to a few-step streaming generator under lightweight fine-tuning easily degrades model performance. We present SemWM, which builds first-person and third-person four-step streaming world models on the frozen MiniMax-H3 backbone with roughly 10K labeled clips each. To better use the pretrained text-following prior, we initialize a learnable semantic action bank from motion-descriptive sentences and optimize it jointly with attention LoRA during offline training. We introduce full-clip block-wise causal attention, a sliding-window KV cache, and a first-chunk attention sink in stages to prevent simultaneous changes in causal direction and history truncation from degrading control. We then apply online causal consistency distillation and autoregressive distribution matching distillation to obtain a four-step streaming generator. Action-control and VBench evaluations on held-out test sets show that both models achieve reliable action following, smooth switching, and consistent visual quality at four denoising steps. Ablations confirm that semantic initialization and joint updates are essential for data-efficient control. Under the same training budget, staged streaming adaptation outperforms direct sliding-window training on both interactive control and visual quality. These results suggest that language-guided action conditioning and staged streaming adaptation can effectively turn pretrained video models into streaming world models under low data and parameter budgets. Project page, code, and model weights are available at https://liyuyao1216.github.io/SemWM/.",
+      "published": "2026-12-07T05:24:36Z",
+      "updated": "2026-12-07T05:24:36Z",
+      "paper_url": "http://arxiv.org/abs/2612.10366v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10366v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Building interactive streaming world models typically requires large-scale action-labeled data and dedicated control branches trained from scratch.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10308v1",
+      "source": "arXiv",
+      "title": "TianMu-Video: Advancing the Quality-Cost Pareto Frontier in E-Commerce Video Generation",
+      "authors": [
+        "TianMu Team",
+        "Qi Wang",
+        "Hairui Peng",
+        "Junhan Liu",
+        "Mengze Wei",
+        "Libin Ma",
+        "Baokun Pan",
+        "Xing Gao"
+      ],
+      "summary": "Scalable e-commerce video generation requires product fidelity, faithful demonstrations, and accurate selling-point communication at sustainable cost. We present TianMu-Video, a framework combining model-aware agent design with domain post-training. Production configurations pair native multi-shot or image-assisted shot-by-shot generation with fixed workflows or adaptive execution. For LTX and H3, post-training combines supervised fine-tuning, preference and reward optimization, and few-step distillation using curated livestream footage and scenario-driven synthetic data. Human evaluation on matched production requests found 91.8% of TianMu-Video outputs usable, compared with 95.0% for Seedance 2.0, while its mean end-to-end cost per 20-second video was approximately 1/155 as high. In a separate blinded comparison under matched generation conditions, reviewers preferred the final post-trained generator over its base checkpoint in 76.4% of the 263 pairs with a decisive preference. This technical report documents the production strategies, training practices, and evaluation methodology underlying this quality-cost trade-off.",
+      "published": "2026-12-07T04:25:41Z",
+      "updated": "2026-12-07T04:25:41Z",
+      "paper_url": "http://arxiv.org/abs/2612.10308v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10308v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.312,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Scalable e-commerce video generation requires product fidelity, faithful demonstrations, and accurate selling-point communication at sustainable cost.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.02329v1",
       "source": "arXiv",
       "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
@@ -19696,6 +22590,109 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10879v1",
+      "source": "arXiv",
+      "title": "Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation",
+      "authors": [
+        "Yijing Cui",
+        "Conglang Zhang",
+        "Zihao Yang",
+        "Zhanpeng Ouyang",
+        "Zhiyu Shen",
+        "Kaicheng Zhang",
+        "Yanqi Bao",
+        "Weiqiang Ren",
+        "Qian Zhang",
+        "Zhen Dong",
+        "Zhengqing Chen",
+        "Bin Wang"
+      ],
+      "summary": "Distribution Matching Distillation (DMD) enables efficient few-step visual generation by aligning student and target distributions. However, DMD suffers from a distribution mismatch between student-generated noisy states and the teacher's target noisy-state distribution. To address these issues, we first analyze the impact of distribution mismatch on DMD supervision and establish an upper bound on teacher prediction error that increases with the KL divergence between target and student noisy-state distributions. Motivated by this analysis, we propose Noise Forcing, a unified distillation framework that exploits the noise process for both teacher correction and supervision regulation. Specifically, Noise-Cycle Correction (NCC) performs local re-noising followed by teacher-guided recovery to reduce distribution mismatch while returning the teacher input to its original noise level. High-Noise Gating (HNG) selectively activates corrected DMD supervision in high-noise regions using an offline-calibrated threshold, while retaining adversarial supervision throughout the noise range. Extensive experiments on text-to-image and text-to-video generation demonstrate the effectiveness of Noise Forcing, achieving an FID of 15.83 (17.7% lower than DMD2) and a VBench total score of 85.25, with further improvements across different distillation frameworks.",
+      "published": "2026-12-07T11:42:26Z",
+      "updated": "2026-12-07T11:42:26Z",
+      "paper_url": "http://arxiv.org/abs/2612.10879v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10879v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.299,
+          "level": "low",
+          "reason": "关键词命中：video generation、text-to-video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation",
+            "text-to-video generation"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_generation",
+        "topic_name": "Video Generation",
+        "score": 0.299,
+        "level": "low",
+        "reason": "关键词命中：video generation、text-to-video generation；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "video generation",
+          "text-to-video generation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Distribution Matching Distillation (DMD) enables efficient few-step visual generation by aligning student and target distributions.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video generation、text-to-video generation；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.02283v1",
       "source": "arXiv",
       "title": "Anchor: Amortized KV-Cache Compaction for Procedural Skills",
@@ -19999,6 +22996,294 @@
       "first_seen_at": "2026-11-25T04:49:22.694180+00:00",
       "last_seen_at": "2026-11-25T04:49:22.694180+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11483v1",
+      "source": "arXiv",
+      "title": "Placing the Bottleneck: Spatial Latent Scene Representations for World Models",
+      "authors": [
+        "Maciej Lewandowski",
+        "Michael Pearce",
+        "Tsun-Yi Yang",
+        "Thomas J. Cashman"
+      ],
+      "summary": "Reliable models of the physical world must preserve geometric structure as they predict scenes across viewpoints. In novel view synthesis, highway architectures preserve observation-derived features and their camera provenance, achieving strong reconstruction quality at the cost of decoder-visible context that grows with the number of observations. Fixed bottlenecks compress observations into a bounded, reusable scene memory, often at the cost of reconstruction quality. We investigate how much of this gap arises from limited capacity and how much from losing the geometric relation between memory and renderer. In a scaled-down SVSM architecture, a fixed bottleneck still trails the highway by 1.5 dB even with the same number of tokens. We propose a spatially placed bottleneck variant of SceneTok that assigns each latent slot to a 3D region. A shared, parameter-free relation between patch-centre rays and latent cells guides both writes to memory and reads for rendering. On CLEVR-TR, spatial placement improves mean-scene PSNR by 3.04 dB with 500 scene tokens. Masking geometry-selected groups of cells produces localized changes in the rendered scene. On MultiShapeNet, spatial placement improves PSNR by 0.70 to 1.08 dB across six matched combinations of model scale and memory capacity. These results suggest that compact scene memories benefit from both capacity and a stable geometric relation to the renderer.",
+      "published": "2026-12-07T16:58:45Z",
+      "updated": "2026-12-07T16:58:45Z",
+      "paper_url": "http://arxiv.org/abs/2612.11483v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11483v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.29,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.LG",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Reliable models of the physical world must preserve geometric structure as they predict scenes across viewpoints.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11069v1",
+      "source": "arXiv",
+      "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+      "authors": [
+        "Haowen Gong",
+        "Qiming Qiu",
+        "Mazeyu Ji",
+        "Zhongyuan Bao",
+        "Zijian Wu",
+        "Kaiyan Xiao",
+        "Zhe Cheng",
+        "Shengzhe Gan",
+        "Xinglei Yu",
+        "Fangneng Zhan"
+      ],
+      "summary": "Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks. Task-relevant play broadens interaction coverage beyond prescribed solutions, yet existing play datasets remain limited in task, robot platform, and observation diversity. We introduce RoboWorld100, a framework and benchmark integrating human-play data collection with world-model training and evaluation. It covers ten categories of manipulation and physical interaction and over 100 task-platform settings across real and simulated environments, spanning diverse robots, collection schemes, and camera configurations. Beyond visual quality, our evaluation measures action consistency and task-progress consistency to assess whether predictions faithfully reflect supplied actions and execution outcomes. Closed-loop policy evaluation and in-model reinforcement learning further examine whether learned dynamics support policy optimization and whether improvements transfer to real robots.",
+      "published": "2026-12-07T13:38:19Z",
+      "updated": "2026-12-07T13:38:19Z",
+      "paper_url": "http://arxiv.org/abs/2612.11069v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11069v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.094,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.29,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Action-conditioned world models promise learned simulators for robot policy evaluation and reinforcement learning, but must capture physical interactions beyond the execution patterns of individual tasks.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10340v1",
+      "source": "arXiv",
+      "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+      "authors": [
+        "Yan Zhang",
+        "Zhiqiang Dong",
+        "Rongjian Xu",
+        "Kun Li",
+        "Guoqiang Wu"
+      ],
+      "summary": "Reducing action-generation steps is useful only if a robot policy retains high task success. We present Bridge-WAM, a framework for one-step vision-language-action control that combines predictive visual training with interval-based action generation. During adaptation, an auxiliary image expert predicts visual latents at multiple future horizons alongside an action expert. The experts share current-observation context, while a structured attention mask keeps future visual tokens outside the action path. To reduce iterative sampling cost, both branches learn MeanFlow interval velocities. Motivated by the evolution of future observations from the current scene, we center their Gaussian sources on current visual latents and available action context, respectively. Visual supervision shapes the shared representation during training. At deployment, the policy uses only the context and action expert. Using LoRA adaptation of pretrained weights and training of added modules, Bridge-WAM achieves 98.5% average success across four LIBERO suites with one action-expert call and 174.471 ms median full-pipeline latency on an RTX 3090. Our ten-step LoRA-adapted pi0.5 reference records 86.75% success and 526.721 ms latency. The one-step operating point thus combines 11.75 percentage points higher recorded success with 66.9% lower median latency. Flow-matching comparisons assess performance across sampling budgets. RoboTwin and a real-robot paper-cup task further characterize deployment scope.",
+      "published": "2026-12-07T04:53:55Z",
+      "updated": "2026-12-07T04:53:55Z",
+      "paper_url": "http://arxiv.org/abs/2612.10340v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10340v1",
+      "categories": [
+        "cs.AI",
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.29,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.AI、cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.29,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.AI、cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Reducing action-generation steps is useful only if a robot policy retains high task success.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.AI、cs.RO"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.02018v1",
@@ -22418,6 +25703,102 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.10325v1",
+      "source": "arXiv",
+      "title": "Source Motion Forcing for Trajectory-Consistent Causal Video Generation",
+      "authors": [
+        "Kai Wu",
+        "Lesi Wei",
+        "Xinji Tan",
+        "Shuning Jia",
+        "Jiabo Zhan",
+        "Hao Yu",
+        "Chun Yuan"
+      ],
+      "summary": "Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference. However, FM supervises denoising only at noisy future destinations, propagating gradients to clean historical object tokens solely through cross-chunk attention and leaving the source states that write the KV cache without direct motion supervision. Analyzing cached representations shows that future displacement emerges in intermediate clean-history states upstream of KV routing. We therefore propose Source Motion Forcing (SMF), which attaches a lightweight, training-only head to directly regress next-chunk 2D displacements from intermediate clean-history object tokens, overcoming indirect cross-chunk credit assignment with zero inference overhead. On pretrained Wan2.1, SMF accelerates convergence to match 70-epoch FM by epoch 50, raises five-epoch parabolic test accuracy from 37.99% to 48.32% (reducing latent prediction MSE by 24.8%), and lowers rollout trajectory error in 3D billiards over FM and geometry attention distillation across multi-seed evaluations.",
+      "published": "2026-12-07T04:39:05Z",
+      "updated": "2026-12-07T04:39:05Z",
+      "paper_url": "http://arxiv.org/abs/2612.10325v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10325v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.125,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.281,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Block-causal autoregressive (AR) video diffusion is widely adopted for streaming generation and world modeling because it pairs parallel teacher-forcing flow matching (FM) during training with key-value (KV) caching at inference.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.02445v1",
       "source": "arXiv",
       "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
@@ -23163,6 +26544,202 @@
       "first_seen_at": "2026-11-04T02:03:15.827661+00:00",
       "last_seen_at": "2026-11-04T02:03:15.827661+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11224v1",
+      "source": "arXiv",
+      "title": "Peekaboo: Visibility-Adaptive World-Action Models for Occlusion-Robust UAV Tracking",
+      "authors": [
+        "Zile Guo",
+        "Enze Zhu",
+        "Zhan Chen",
+        "Kan Wei",
+        "Chang Tian",
+        "Xiaoxuan Liu",
+        "Lei Wang"
+      ],
+      "summary": "Unmanned aerial vehicle (UAV) active tracking has shown promise in applications such as public security, search and rescue, and wildlife conservation. However, occlusions encountered during tracking degrade target observations, requiring the UAV to exploit reliable temporal cues to infer target motion and perform corrective maneuvers to restore tracking. Existing UAV tracking benchmarks rarely combine expert demonstrations of proactive visibility maintenance and occlusion recovery with systematic closed-loop evaluation, making it difficult for models to learn visibility-adaptive prediction and corrective control. We propose Peekaboo, a dual--stream world--action framework centered on Visibility-Modulated Adaptive Coordination (VMAC). VMAC uses target visibility scores to coordinate world modeling and action generation, selectively weighting historical world features for action planning while coupling predicted dynamics with control through observation gaps. We further introduce PeekTrack, a benchmark combining four target-motion patterns with five visibility regimes. PeekTrack provides 200K expert-demonstration windows with visibility scores to support Peekaboo's two-stage visibility curriculum. The fixed test set of 248 held-out routes enables systematic closed-loop evaluation of tracking continuity and occlusion recovery, including zero-shot cross-environment generalization. Peekaboo achieves 95.83% reacquisition success rate, exceeding the strongest baseline by 14.58 percentage points, demonstrating effective visibility-adaptive coordination for robust UAV tracking under occlusion.",
+      "published": "2026-12-07T14:50:15Z",
+      "updated": "2026-12-07T14:50:15Z",
+      "paper_url": "http://arxiv.org/abs/2612.11224v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11224v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.259,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Unmanned aerial vehicle (UAV) active tracking has shown promise in applications such as public security, search and rescue, and wildlife conservation.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11015v1",
+      "source": "arXiv",
+      "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+      "authors": [
+        "Xintao Chao",
+        "Yushan Liu",
+        "Yanrui Xu",
+        "Hongsheng Li",
+        "Lingfeng Zhang",
+        "Yifan Xie",
+        "Shoujie Li",
+        "Shiyuan Dong",
+        "Peibo Sun",
+        "Fang Chen",
+        "Wenbo Ding"
+      ],
+      "summary": "Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills. A policy must therefore decide which positions within a chunk need correction and how much of the chunk to execute before replanning. We introduce W-MoE (World-Model-Grounded Mixture of Experts), which makes both decisions from the predicted consequences of a shared nominal plan. A World Model predicts the multi-horizon latent consequences of a 16-step nominal plan, and a Temporal Router uses them to assign one of six residual flow experts, or no correction, to each action position. Risk-Gated Execution then commits a nonempty prefix based on route uncertainty, motion discontinuity, and residual magnitude, and the policy replans from the latest observation. Averaged over three training seeds, W-MoE achieves 98.0% success on LIBERO and 82.1% full-sequence success (SR@5) with an average completed length of 4.58/5 on CALVIN ABC$\\rightarrow$D. Shuffling the predicted future tokens at inference reduces both the agreement between predicted expert transitions and skill boundaries and task success, indicating that the Temporal Router relies on the temporal structure of the predictions. On four real-world single-arm tasks, W-MoE reaches 62.5% mean success, compared with 43.8% for OpenVLA-OFT. These results suggest that predicted consequences localize where control should change within a chunk, while route-and-motion diagnostics decide how far to commit.",
+      "published": "2026-12-07T13:07:23Z",
+      "updated": "2026-12-07T13:07:23Z",
+      "paper_url": "http://arxiv.org/abs/2612.11015v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11015v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.188,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.259,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Action chunking amortizes inference in vision-language-action policies, but during long-horizon manipulation a single chunk can span several skills.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.41760v1",
@@ -24017,6 +27594,281 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.11383v1",
+      "source": "arXiv",
+      "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
+      "authors": [
+        "Jiahao Tian",
+        "Qingsong Xie",
+        "Zhifeng Li",
+        "Chi Zhang"
+      ],
+      "summary": "Audio-video diffusion transformers (AV-DiTs) generate video with synchronized audio, but sampling takes dozens of costly dual-stream passes. Training-free caching assumes a single modality, whereas an AV-DiT's streams interact at every block: caching one feeds stale features into the other. We present AVCache, exploiting the streams' compute asymmetry: audio, with negligible step latency, is computed every step, while caching targets the video stream. On skip steps, cached per-layer video-to-audio (V2A) attention residuals keep audio visually conditioned. Skips are gated by combining an online Kalman-filter estimate of video drift with Cross-Modal Coupling Invariance, our finding that cross-modal influence, relative to a modality's own change, depends only on the timestep and is calibrated once. At compute steps, AVCache periodically recomputes only AV-critical tokens, located via V2A attention, and fast-changing tokens. Experiments on LTX-2 and Ovi show substantial acceleration with negligible degradation in video quality, audio quality, and audio-visual alignment.",
+      "published": "2026-12-07T16:13:36Z",
+      "updated": "2026-12-07T16:13:36Z",
+      "paper_url": "http://arxiv.org/abs/2612.11383v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11383v1",
+      "categories": [
+        "cs.SD",
+        "cs.CV"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.25,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Audio-video diffusion transformers (AV-DiTs) generate video with synchronized audio, but sampling takes dozens of costly dual-stream passes.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.11135v1",
+      "source": "arXiv",
+      "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+      "authors": [
+        "Chongkei Chang",
+        "Zhidong Deng"
+      ],
+      "summary": "When a ball rolls into a tunnel, a person does not wait for it to come out, but reaches for the exit. Vision-language-action (VLA) models, despite rapid progress in general-purpose manipulation, still struggle with such objects that keep moving while temporarily out of sight. The robot must infer the object's motion before it disappears, move in advance to where it will reappear, and grasp it the moment it does. We present AnyWM, a standalone world model that enables any VLA to manipulate such objects without modifying the VLA. VLAs differ widely inside, yet the action trajectory they output is a language they all share. AnyWM takes only this trajectory from the VLA, observes how the scene is evolving, and regenerates actions that account for where the object will be. At its core is our Trajectory Intent Decomposer, which reads from a trajectory what the VLA intends to do. Rather than learning a separate representation for each VLA, it breaks every trajectory into short motion segments and processes each with experts selected by the motion it contains, so that all VLAs share the same experts. A trajectory from an unseen VLA is then a new combination of familiar segments and can be understood without further training. For evaluation we design Peekaboo, a benchmark of 33 tasks in which every target must pass through an occluder before it can be grasped. At each tuning extent, a single set of AnyWM weights improves all six VLAs we evaluate. Average success rises from 52.9% to 78.2% for fully fine-tuned VLAs, and from 11.8% to 72.0% for VLAs that have barely been fine-tuned. AnyWM also generalizes zero-shot to GR00T N1.7, a VLA absent from its training, raising its success rate from 69.8% to 78.0%. With AnyWM, a real robot sorts parcels on a conveyor with an average success rate of 76.7%.",
+      "published": "2026-12-07T13:58:24Z",
+      "updated": "2026-12-07T13:58:24Z",
+      "paper_url": "http://arxiv.org/abs/2612.11135v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11135v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.25,
+        "level": "low",
+        "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "When a ball rolls into a tunnel, a person does not wait for it to come out, but reaches for the exit.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "文本语义与方向描述存在弱相关，需要人工复核。"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10546v1",
+      "source": "arXiv",
+      "title": "ProgStyle: Image Style Transfer via Progressive Filtering Attention",
+      "authors": [
+        "Hongda Liu",
+        "Xianke Qiang",
+        "Yang Yong",
+        "Yiyuan Xie",
+        "Yan Liu",
+        "Jun Huang",
+        "Ruihao Gong"
+      ],
+      "summary": "Attention mechanisms have achieved remarkable results in image style transfer due to their ability to model long-range dependencies. However, this feature-intensive modeling paradigm suffers from two limitations. (1) It computes attention between content tokens and all style tokens, including irrelevant ones, leading to suboptimal stylization results. (2) Global attention introduces significant computational overhead due to its quadratic complexity. Therefore, accurately selecting style tokens relevant to the current content query while avoiding redundant similarity computations remains a key challenge. However, directly identifying the most relevant style tokens in a single step is difficult due to the complex content-style correspondence. To address this issue, we propose a Progressive Filtering Transformer (PFT), instantiated as ProgStyle, which progressively filters out irrelevant style tokens across stylization rounds via Progressive Filtering Attention (PFA). PFA links attention maps across adjacent rounds to improve the consistency of content-style matching, enabling the model to focus on more informative style tokens while suppressing irrelevant ones. As a result, ProgStyle reduces computational cost while improving stylization quality. Extensive qualitative and quantitative experiments demonstrate that ProgStyle outperforms state-of-the-art methods in both effectiveness and efficiency.",
+      "published": "2026-12-07T07:51:45Z",
+      "updated": "2026-12-07T07:51:45Z",
+      "paper_url": "http://arxiv.org/abs/2612.10546v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10546v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "sparse_attention",
+      "matches": [
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：global attention；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "global attention"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_generation",
+        "topic_name": "Video Generation",
+        "score": 0.25,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Attention mechanisms have achieved remarkable results in image style transfer due to their ability to model long-range dependencies.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2611.41540v1",
       "source": "arXiv",
       "title": "RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation",
@@ -24303,6 +28155,187 @@
       "first_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "last_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.11367v1",
+      "source": "arXiv",
+      "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+      "authors": [
+        "John Donaghy"
+      ],
+      "summary": "We evaluate how accurately learned world models predict the effects of an agent's actions on other actors. Three simulator runs share an initial state and noise sequence. Comparing a planned action with a null action gives its total effect. Repeating the plan with other actors' decisions fixed at their null values gives the direct effect relative to the null run. The remaining effect is the reaction. Across 1107 models from seven families, the association between realism rank and reaction NMSE (squared total-effect error divided by reaction energy) varies by domain (Kendall rank correlations of 0.07 in an arena, 0.42 in a limit-order market and 0.30 in multi-lane traffic). Using total-effect NMSE and repeating the experiment on three additional seeds give similar results. Most families capture more of the direct effect than of the reaction. RSSM and EBM capture little of either in arena and traffic. Exploratory analyses in those domains show that some more realistic models capture more of the reaction but accumulate larger residual errors over the rollout. Code, simulators and all runs are available at https://github.com/gensyn-ai/realistic-not-reactive.",
+      "published": "2026-12-07T16:06:31Z",
+      "updated": "2026-12-07T16:06:31Z",
+      "paper_url": "http://arxiv.org/abs/2612.11367v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11367v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.228,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "We evaluate how accurately learned world models predict the effects of an agent's actions on other actors.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.10737v1",
+      "source": "arXiv",
+      "title": "What Does a Model Learn from a Changing World?",
+      "authors": [
+        "Gaurav R. Ghosal",
+        "Aditi Raghunathan"
+      ],
+      "summary": "Many of the facts that a model memorizes change over time, and how they change often has predictable regularities: some facts stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement). We refer to the set of regularities a model preserves under future updates as its factual world model and study how observing facts change during training influences it. Through controlled experiments, we find that all models that observe facts change learn persistence, preserving more of their constant facts through an update than a model that sees no change. However, the order in which they observe changing facts determines which of the other regularities they learn. When facts are observed in chronological order, the model learns which answer comes next (succession), but an update to one fact spreads little to the facts that change with it. When the same facts are shuffled, as in standard pretraining, the model instead learns which facts change together (co-movement), so an update to one fact spreads to the others in its group. We show that these two factual world models reflect individual versus shared storage of facts. Our findings indicate that models can learn how facts change during pretraining, suggesting that pretraining-time interventions could make models easier to edit.",
+      "published": "2026-12-07T09:58:31Z",
+      "updated": "2026-12-07T09:58:31Z",
+      "paper_url": "http://arxiv.org/abs/2612.10737v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10737v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.228,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Many of the facts that a model memorizes change over time, and how they change often has predictable regularities: some facts stay constant (persistence), some evolve in a fixed sequence (succession), and some change together (co-movement).",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2611.41277v1",
@@ -26386,11 +30419,11 @@
     }
   ],
   "stats": {
-    "paper_count": 268,
-    "new_paper_count": 0,
+    "paper_count": 306,
+    "new_paper_count": 38,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-06T03:05:44.104025+00:00",
+    "collection_cutoff_iso": "2026-12-07T03:11:08.051534+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
@@ -26402,7 +30435,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 1351201,
+    "data_bytes": 1545026,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
