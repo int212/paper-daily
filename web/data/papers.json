@@ -1,6 +1,6 @@
 {
-  "generated_at": "Fri, 11 Dec 2026 11:27:58 +0000",
-  "generated_at_iso": "2026-12-11T11:27:58.596581+00:00",
+  "generated_at": "Sat, 12 Dec 2026 11:46:15 +0000",
+  "generated_at_iso": "2026-12-12T11:46:15.874068+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -2133,7 +2133,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.13544v1",
@@ -7016,7 +7016,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17071v1",
@@ -7119,7 +7119,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2608.27406v1",
@@ -11163,7 +11163,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2609.36832v1",
@@ -11465,7 +11465,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.13258v1",
@@ -14040,7 +14040,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.12990v1",
@@ -15701,7 +15701,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.16990v1",
@@ -15804,7 +15804,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.13504v1",
@@ -16928,7 +16928,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15249v1",
@@ -18243,7 +18243,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17162v1",
@@ -18339,7 +18339,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17024v1",
@@ -18438,7 +18438,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15307v1",
@@ -20770,7 +20770,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.13428v1",
@@ -21465,7 +21465,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.10628v1",
@@ -22610,7 +22610,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15228v1",
@@ -27964,7 +27964,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.14777v1",
@@ -34276,7 +34276,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15258v1",
@@ -35114,7 +35114,7 @@
       },
       "first_seen_at": "2026-12-11T11:27:58.596581+00:00",
       "last_seen_at": "2026-12-11T11:27:58.596581+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.11367v1",
@@ -37763,22 +37763,22 @@
   ],
   "stats": {
     "paper_count": 382,
-    "new_paper_count": 18,
+    "new_paper_count": 0,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-10T10:15:24.584502+00:00",
+    "collection_cutoff_iso": "2026-12-11T11:27:58.596581+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
     "successful_fetches": 6,
     "failed_fetches": 0,
-    "retained_paper_count": 364,
-    "retained_recent_low_count": 260,
+    "retained_paper_count": 382,
+    "retained_recent_low_count": 274,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 1919747,
+    "data_bytes": 1919728,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
