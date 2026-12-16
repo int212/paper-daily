@@ -1,6 +1,6 @@
 {
-  "generated_at": "Tue, 15 Dec 2026 15:57:44 +0000",
-  "generated_at_iso": "2026-12-15T15:57:44.648125+00:00",
+  "generated_at": "Wed, 16 Dec 2026 09:44:07 +0000",
+  "generated_at_iso": "2026-12-16T09:44:07.425696+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -2139,7 +2139,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22025v1",
@@ -2261,7 +2261,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.16783v1",
@@ -7937,7 +7937,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.10360v1",
@@ -11793,7 +11793,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22688v1",
@@ -11888,7 +11888,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17132v1",
@@ -13465,7 +13465,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15199v1",
@@ -14876,7 +14876,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.14854v1",
@@ -16241,6 +16241,104 @@
       "first_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "last_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.25011v1",
+      "source": "arXiv",
+      "title": "BADAS-3-Edge: A Driving World Model That Runs on the Dashcam",
+      "authors": [
+        "Roni Goldshmidt",
+        "Yossi Kindi",
+        "Hamish Scott",
+        "Lorenzo Niccolini"
+      ],
+      "summary": "Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam. Their size, input resolution and per-frame window recomputation, however, put them far beyond the inexpensive processors inside production dashcams. We present BADAS-3-Edge, a 29M-parameter causal video transformer that carries all four outputs of the 1.04B-parameter BADAS-3.0 model (collision risk, six candidate trajectories with a selector, ego pose and speed) onto a dashcam with a 1 GB NPU. The student is initialised from an in-domain driving world model and distilled from the teacher. A key-value cache and two phase-shifted, weight-shared streams replace the window recomputation and give one output per frame at 8 Hz; over an hour of sustained operation on the camera no step exceeded the frame period. The student ranks collision risk within a few hundredths of AP of models ten to thirty-six times larger, and selecting one of its candidate plans, rather than averaging them, doubles the number of reconstructed real crashes it passes. Controlled studies show that the in-domain world-model prior matters as much as depth for a model this small, and that training through the cache recovers most of the trajectory accuracy that a window-trained model loses when it streams. The student is offered as a hosted model.",
+      "published": "2026-12-15T18:08:54Z",
+      "updated": "2026-12-15T18:08:54Z",
+      "paper_url": "http://arxiv.org/abs/2612.25011v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25011v1",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.381,
+          "level": "low",
+          "reason": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model",
+            "driving world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.312,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：video transformer；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video transformer"
+          ]
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL、cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.381,
+        "level": "low",
+        "reason": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "world model",
+          "driving world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Driving world models learn rich representations of how scenes evolve, and models built on them can anticipate collisions, predict future trajectories and estimate ego-motion from a single dashcam.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model、driving world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.17344v1",
@@ -18090,7 +18188,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.11205v1",
@@ -18660,6 +18758,102 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.24835v1",
+      "source": "arXiv",
+      "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+      "authors": [
+        "Pingxin Ku",
+        "Runze Lv",
+        "Siyuan Chen",
+        "Jiahong Zhang",
+        "Irvine Lu",
+        "Xinlei Yi"
+      ],
+      "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
+      "published": "2026-12-15T16:37:56Z",
+      "updated": "2026-12-15T16:37:56Z",
+      "paper_url": "http://arxiv.org/abs/2612.24835v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24835v1",
+      "categories": [
+        "cs.CV",
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.353,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.353,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.22951v1",
       "source": "arXiv",
       "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
@@ -18760,7 +18954,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22806v1",
@@ -18855,7 +19049,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22802v1",
@@ -18947,7 +19141,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22564v1",
@@ -19048,7 +19242,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22331v1",
@@ -19145,7 +19339,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17336v1",
@@ -21768,7 +21962,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.16972v1",
@@ -23703,7 +23897,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22650v1",
@@ -23810,7 +24004,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22625v1",
@@ -23902,7 +24096,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22378v1",
@@ -23995,7 +24189,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17284v1",
@@ -26448,6 +26642,101 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.25140v1",
+      "source": "arXiv",
+      "title": "Tour the World Using Internet Photos",
+      "authors": [
+        "Laith Tahboub",
+        "Vinayak Gupta",
+        "Hadi Alzayer",
+        "Jia-Bin Huang"
+      ],
+      "summary": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video world model to condition on the reference photo, the supporting photos, and its own generated frames, using both point-cloud projections and a spatial memory. The model takes scene structure from all photos, appearance from the reference, and temporal continuity from the generated frames. To learn these roles, we train on multiview captures, editing the supporting photos to vary lighting, weather, season, and transient objects while keeping the reference and target video unchanged. On MegaScenes, WorldTour produces coherent flythroughs, including full 360-degree orbits. On both the NeRF-OSR and Wild DL3DV datasets, WorldTour achieves favorable results compared with state-of-the-art methods.",
+      "published": "2026-12-15T18:58:38Z",
+      "updated": "2026-12-15T18:58:38Z",
+      "paper_url": "http://arxiv.org/abs/2612.25140v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25140v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.319,
+          "level": "low",
+          "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "video world model",
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.319,
+        "level": "low",
+        "reason": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "video world model",
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：video world model、world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.22953v1",
       "source": "arXiv",
       "title": "Provenance Tracing for World Models: Was This Agent Trained in My World Model?",
@@ -26536,7 +26825,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22613v1",
@@ -26629,7 +26918,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22465v1",
@@ -26723,7 +27012,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22347v1",
@@ -26826,7 +27115,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22219v1",
@@ -26921,7 +27210,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22137v1",
@@ -27014,7 +27303,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22041v1",
@@ -27102,7 +27391,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15464v1",
@@ -30011,7 +30300,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22529v1",
@@ -30105,7 +30394,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22322v1",
@@ -30203,7 +30492,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17317v1",
@@ -33665,7 +33954,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.15059v1",
@@ -35075,6 +35364,216 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.24933v1",
+      "source": "arXiv",
+      "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+      "authors": [
+        "Xinjiang Wang",
+        "Xia Chen",
+        "Zhihao Sun",
+        "Taojun Ding",
+        "Wenhao Hu",
+        "Tingyang Xiao",
+        "Wei Feng",
+        "Yuhan Guo",
+        "Haoyi Jiang",
+        "Yu Zhong",
+        "Wenkang Hu",
+        "Jiawei Li",
+        "Yiwei Jin",
+        "Sicheng Yu",
+        "Mengao Zhao",
+        "Ziang Li",
+        "Chaodong Huang",
+        "Hongyu Xie",
+        "Xinjie Wang",
+        "Sen Wang",
+        "Mengchen Ma",
+        "Zihao Chen",
+        "Zhengmao Sun",
+        "Kun Wu",
+        "Haoran Wang",
+        "Jinchuan Zhang",
+        "Wei Xu",
+        "Ruigang Yang",
+        "Liu Liu",
+        "Zhizhong Su"
+      ],
+      "summary": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations. We introduce HWM-0 (Horizon World Model), a unified world model that integrates embodied understanding, world prediction, and action prediction. By jointly modeling task semantics, visual dynamics, and shared task-space actions, HWM-0 learns from over 100,000 hours of human, robot, and simulated experience. A single checkpoint achieves competitive performance across five robot benchmarks without benchmark-specific post-training. Scaling egocentric experience improves action prediction and closed-loop robot execution. HWM-0 achieves leading performance across multiple robot benchmarks and demonstrates strong instruction following in understanding, prediction, and execution. Real-world experiments further demonstrate generalist manipulation, dexterous adaptation, and agent-guided execution. These results support unified world modeling as a scalable foundation for robot learning.",
+      "published": "2026-12-15T17:26:43Z",
+      "updated": "2026-12-15T17:26:43Z",
+      "paper_url": "http://arxiv.org/abs/2612.24933v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24933v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.125,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.259,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Building generalist robots requires learning from diverse world experience beyond robot demonstrations.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
+    },
+    {
+      "id": "2612.24874v1",
+      "source": "arXiv",
+      "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+      "authors": [
+        "Carmen Wang",
+        "Xin Gao"
+      ],
+      "summary": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled. Recovering one factor per coordinate therefore requires both the right subspace and basis. To fix the basis without adding parameters or raising linear predictive risk, we introduce a closed-form anisotropic predictor (AP-JEPA). Its loss provably splits into a rotation-invariant dense-predictor term that selects the subspace and a cross-talk term that aligns coordinates with factors of distinct timescales. However, nonlinear encoders can still fill this subspace with spurious features, such as squares of slow factors. We characterize when whitening and SIGReg prevent this and propose PairSIGReg to jointly regularize consecutive embeddings, recovering the factor subspace for any distinct timescale spectrum. Across six dynamical and image benchmarks, AP-JEPA with PairSIGReg raises average mean correlation coefficient (MCC) from $.636$ to $.778$ while achieving the highest linear readout ($R^2=.902$). Because cross-talk decouples from the subspace, minimizing it in closed form on frozen I-JEPA and V-JEPA preserves linear readout and lifts single-coordinate $R^2$ from~$.10$ to~$.81$. Finally, adding these terms to the LeWM world model improves both its native MCC and its goal-image planning success.",
+      "published": "2026-12-15T16:54:14Z",
+      "updated": "2026-12-15T16:54:14Z",
+      "paper_url": "http://arxiv.org/abs/2612.24874v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.24874v1",
+      "categories": [
+        "cs.LG"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.259,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.LG",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Joint-Embedding Predictive Architectures (JEPAs) learn latent world models, yet dense predictors and isotropic regularizers absorb arbitrary rotations, leaving physical factors entangled.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.LG"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.22081v1",
       "source": "arXiv",
       "title": "MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports",
@@ -35175,7 +35674,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.13264v1",
@@ -36695,7 +37194,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17246v1",
@@ -37543,6 +38042,97 @@
       "first_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "last_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.25130v1",
+      "source": "arXiv",
+      "title": "KAAN: Kolmogorov-Arnold attention network for medical image segmentation",
+      "authors": [
+        "Dalia Alzu'bi",
+        "A. Ben Hamza"
+      ],
+      "summary": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts. These challenges are further exacerbated by heterogeneous backgrounds and irregular object boundaries. To address these issues, we propose a novel U-shaped Kolmogorov-Arnold Attention Network (KAAN) architecture that synergistically integrates convolutional feature extraction with attention-guided Kolmogorov-Arnold network (AttenKAN) blocks. Each AttenKAN block is comprised of a global-local attention mechanism that balances local precision with global awareness, and a DualKAN module that captures anisotropic spatial relationships along width and height dimensions, improving segmentation of elongated or irregular structures, in conjunction with a KAN layer that provides a universal function approximation using Bernstein polynomial basis functions, enhancing nonlinear expressiveness. Extensive quantitative and qualitative evaluations across five publicly available datasets encompassing diverse modalities demonstrate that KAAN consistently achieves state-of-the-art performance, outperforming recent baselines, while maintaining computational efficiency.",
+      "published": "2026-12-15T18:56:31Z",
+      "updated": "2026-12-15T18:56:31Z",
+      "paper_url": "http://arxiv.org/abs/2612.25130v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.25130v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "sparse_attention",
+      "matches": [
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.228,
+          "level": "low",
+          "reason": "关键词命中：local attention；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "local attention"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "sparse_attention",
+        "topic_name": "Sparse Attention",
+        "score": 0.228,
+        "level": "low",
+        "reason": "关键词命中：local attention；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "local attention"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Medical image segmentation remains a fundamental yet challenging task in computer-assisted diagnosis due to the inherent complexity of anatomical structures, variability in imaging modalities, and the presence of noise and artifacts.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：local attention；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.16738v1",
@@ -38673,7 +39263,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41697v1",
@@ -39499,7 +40089,7 @@
       },
       "first_seen_at": "2026-12-15T15:57:44.648125+00:00",
       "last_seen_at": "2026-12-15T15:57:44.648125+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.14830v1",
@@ -40469,23 +41059,23 @@
     }
   ],
   "stats": {
-    "paper_count": 410,
-    "new_paper_count": 33,
+    "paper_count": 416,
+    "new_paper_count": 6,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-14T09:54:57.270444+00:00",
+    "collection_cutoff_iso": "2026-12-15T15:57:44.648125+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
     "successful_fetches": 6,
     "failed_fetches": 0,
-    "retained_paper_count": 377,
-    "retained_recent_low_count": 269,
+    "retained_paper_count": 410,
+    "retained_recent_low_count": 299,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 2058237,
+    "data_bytes": 2087580,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
