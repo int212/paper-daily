@@ -1,6 +1,6 @@
 {
-  "generated_at": "Wed, 16 Dec 2026 09:44:07 +0000",
-  "generated_at_iso": "2026-12-16T09:44:07.425696+00:00",
+  "generated_at": "Thu, 17 Dec 2026 02:07:39 +0000",
+  "generated_at_iso": "2026-12-17T02:07:39.654648+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -16338,7 +16338,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17344v1",
@@ -18851,7 +18851,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22951v1",
@@ -26734,7 +26734,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22953v1",
@@ -35480,7 +35480,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.24874v1",
@@ -35571,7 +35571,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22081v1",
@@ -38132,7 +38132,7 @@
       },
       "first_seen_at": "2026-12-16T09:44:07.425696+00:00",
       "last_seen_at": "2026-12-16T09:44:07.425696+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.16738v1",
@@ -41060,22 +41060,22 @@
   ],
   "stats": {
     "paper_count": 416,
-    "new_paper_count": 6,
+    "new_paper_count": 0,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-15T15:57:44.648125+00:00",
+    "collection_cutoff_iso": "2026-12-16T09:44:07.425696+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
     "successful_fetches": 6,
     "failed_fetches": 0,
-    "retained_paper_count": 410,
-    "retained_recent_low_count": 299,
+    "retained_paper_count": 416,
+    "retained_recent_low_count": 305,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 2087580,
+    "data_bytes": 2087574,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
