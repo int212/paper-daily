@@ -1,6 +1,6 @@
 {
-  "generated_at": "Thu, 24 Dec 2026 02:19:52 +0000",
-  "generated_at_iso": "2026-12-24T02:19:52.259078+00:00",
+  "generated_at": "Fri, 25 Dec 2026 02:17:16 +0000",
+  "generated_at_iso": "2026-12-25T02:17:16.075765+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -11699,6 +11699,107 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.40194v1",
+      "source": "arXiv",
+      "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+      "authors": [
+        "Tianyi Yan",
+        "Zijun Wang",
+        "Dubing Chen",
+        "Jiasen Zheng",
+        "Xingtai Gui",
+        "Huan Zheng",
+        "Siyu Ren",
+        "FengJiao Chen",
+        "Xuezhi Cao",
+        "Cheng-zhong Xu",
+        "Jianbing Shen"
+      ],
+      "summary": "World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states. However, view-indexed video and depth predictors expend multi-billion-parameter backbones on photometric appearance or tie geometric density to camera frustums, whereas Lagrangian 3D surface-point trajectories define no state variable at fixed workspace coordinates, leaving vacated free-space clearance and newly exposed occluded structures unsupervised. We present VoxWAM, a 3D-native world-action framework operating purely from calibrated multi-view RGB, language, and proprioception without hardware depth sensors. VoxWAM represents the workspace on a view-invariant 2 cm metric 3D semantic occupancy field under dual Eulerian state-transition and Lagrangian 3D-displacement supervision, unifying three components: (i) calibrated RGB-to-field perception combining depth-guided volumetric lifting, multi-scale volumetric enhancement, and shared 2D/3D prototype supervision; (ii) an action-conditioned 4D world model (VoxWAM-WM) built on a time-preserving causal 3D Occupancy VAE, conditioning a 4D spatiotemporal DiT uniformly on swept 3D robot volumes to simulate contact dynamics across diverse trained robot morphologies without kinematic retargeting; and (iii) a compact occupancy-native world-action policy (0.8B policy; 0.2B 4D DiT core) that couples hierarchical 3D field and perception features with the pretrained world trunk via causal-isolated pre-RoPE memory routing for single-prefill, future-decoding-free control.",
+      "published": "2026-12-24T02:23:56Z",
+      "updated": "2026-12-24T02:23:56Z",
+      "paper_url": "http://arxiv.org/abs/2612.40194v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40194v1",
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.415,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.415,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "World-Action Models (WAMs) ground robotic manipulation in anticipating how candidate motions reshape physical workspace states.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.CV、cs.RO"
+      },
+      "first_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "last_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.22746v1",
       "source": "arXiv",
       "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
@@ -18666,7 +18767,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2611.41728v1",
@@ -18969,7 +19070,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.24835v1",
@@ -22177,7 +22278,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.38243v1",
@@ -22275,7 +22376,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22925v1",
@@ -23172,7 +23273,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.17285v1",
@@ -27242,7 +27343,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22953v1",
@@ -34079,6 +34180,97 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.40216v1",
+      "source": "arXiv",
+      "title": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
+      "authors": [
+        "Wenqi Zeng",
+        "Haotian Ma",
+        "YuAng Chen"
+      ],
+      "summary": "Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest. The same fraction of exact blocks can produce very different errors across heads and across generation requests. We introduce \\textbf{Astra-Attn} (Adaptive Sparsity Through Routing and Allocation), a training-free method that uses the final dense warm-up step to estimate how each head's projected error changes with its allocation of exact blocks. Astra-Attn allocates a budget using these measurements and ranks blocks within each query row by pooled attention mass and key variation along the query direction. The allocation is fitted on the current request without an offline head table. At matched reference sparsities near 85\\,\\%, Astra-Attn improves PSNR to the dense output by 0.30--2.48\\,dB over Sol-Attn across Wan2.1-14B, HunyuanVideo-13B and LTX-2.3-22B. It also yields the lowest LPIPS among the evaluated methods at these operating points. The fidelity gain also allows Astra-Attn to use higher sparsity at selected operating points, reducing generation latency while remaining closer to the dense reference than Sol-Attn. Code is available at \\url{https://github.com/yuang-chen/Astra-Attn}.",
+      "published": "2026-12-24T02:54:59Z",
+      "updated": "2026-12-24T02:54:59Z",
+      "paper_url": "http://arxiv.org/abs/2612.40216v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40216v1",
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "seed_topic": "sparse_attention",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：sparse attention；arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": [
+            "sparse attention"
+          ]
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.281,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.CV、cs.LG",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Sparse attention accelerates video diffusion by computing selected blocks exactly and approximating the rest.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "last_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.21869v1",
       "source": "arXiv",
       "title": "RACE: Refresh-Anchored Cache for Diffusion Acceleration",
@@ -35486,6 +35678,103 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.40207v1",
+      "source": "arXiv",
+      "title": "Prototype-Grounded World Model for Tooth Alignment with Joint-Embedding Predictive Architecture",
+      "authors": [
+        "Yeying Fan",
+        "Tianle Dai",
+        "Yukun Wang",
+        "Changsong Lei",
+        "Shaofeng Wang",
+        "Huankun Sheng",
+        "Ming Li",
+        "YongJin Liu"
+      ],
+      "summary": "3D tooth alignment is a critical task in digital orthodontics, as it has important implications for oral health and quality of life. Existing methods primarily predict a single post-treatment tooth arrangement from initial geometry, overlooking the effects of different treatment intentions on treatment processes and outcomes. In clinical practice, orthodontists draw on previous cases to inform clinical judgments and formulate treatment intentions. Inspired by this practice, we propose a prototype-grounded world model for tooth alignment that rolls out post-treatment tooth arrangements under different treatment intentions, while supporting clinician-in-the-loop interaction during the rollout. Specifically, an LLM-based policy agent proposes candidate treatment intentions. Prototype-grounded dynamics integrates target-state prediction based on the joint-embedding predictive architecture (JEPA) with hierarchical retrieval from a tooth-action prototype bank, leveraging historical action patterns to bridge abstract treatment intentions and concrete tooth actions. Finally, inference independently rolls out post-treatment arrangements under alternative treatment intentions. Extensive ablation and comparative experiments demonstrate the effectiveness and superiority of our method, highlighting its potential in orthodontic treatment.",
+      "published": "2026-12-24T02:42:39Z",
+      "updated": "2026-12-24T02:42:39Z",
+      "paper_url": "http://arxiv.org/abs/2612.40207v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.40207v1",
+      "categories": [
+        "cs.CV"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.259,
+          "level": "low",
+          "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+          "keyword_hits": [
+            "world model"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.188,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.125,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.259,
+        "level": "low",
+        "reason": "关键词命中：world model；arXiv 分类重合：cs.CV",
+        "keyword_hits": [
+          "world model"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "3D tooth alignment is a critical task in digital orthodontics, as it has important implications for oral health and quality of life.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：world model；arXiv 分类重合：cs.CV"
+      },
+      "first_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "last_seen_at": "2026-12-25T02:17:16.075765+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.38306v1",
       "source": "arXiv",
       "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
@@ -35581,7 +35870,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.24933v1",
@@ -39284,7 +39573,7 @@
       },
       "first_seen_at": "2026-12-24T02:19:52.259078+00:00",
       "last_seen_at": "2026-12-24T02:19:52.259078+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.22006v1",
@@ -41176,23 +41465,23 @@
     }
   ],
   "stats": {
-    "paper_count": 417,
-    "new_paper_count": 8,
+    "paper_count": 420,
+    "new_paper_count": 3,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-23T02:01:46.135006+00:00",
+    "collection_cutoff_iso": "2026-12-24T02:19:52.259078+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
     "successful_fetches": 6,
     "failed_fetches": 0,
-    "retained_paper_count": 409,
-    "retained_recent_low_count": 298,
+    "retained_paper_count": 417,
+    "retained_recent_low_count": 306,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 2094865,
+    "data_bytes": 2109102,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
