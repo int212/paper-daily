@@ -1,6 +1,6 @@
 {
-  "generated_at": "Tue, 29 Dec 2026 04:09:35 +0000",
-  "generated_at_iso": "2026-12-29T04:09:35.194541+00:00",
+  "generated_at": "Wed, 30 Dec 2026 02:32:28 +0000",
+  "generated_at_iso": "2026-12-30T02:32:28.148183+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -17539,6 +17539,104 @@
       "first_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "last_seen_at": "2026-11-19T03:03:11.629439+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.45908v1",
+      "source": "arXiv",
+      "title": "ReKey: Benchmarking and Learning Agentic Keyframe Reflection for Video Generation",
+      "authors": [
+        "Xinghua Lou",
+        "Junjie Wang",
+        "Yitong Hong",
+        "Gezhong Pan",
+        "Yifan Yang",
+        "Yunxin Li",
+        "Xin Tao",
+        "Baotian Hu",
+        "Zhuotao Tian"
+      ],
+      "summary": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies. This limitation has motivated Reflective Video Generation (RVG), a paradigm that introduces explicit reflection and correction into the generation process. We introduce ReKey-Bench to evaluate RVG. It comprises 400 video cases and 784 keyframe evaluation samples, covering keyframe verification, rectification, and downstream video improvement. Evaluation of existing vision-language models (VLMs) on ReKey-Bench reveals that they may overlook visual errors or produce rectifications that violate the keyframe plan. To address these limitations, we propose ReKey, an agent framework for evidence-grounded keyframe reflection. We train its reflection agent through on-policy self-distillation, providing a frozen teacher with question-answer-evidence (QAE) as privileged context. ReKey achieves gains of 13.3 points in keyframe verification F1 and 15.9 points in keyframe rectification score over Qwen3.5 on ReKey-Bench, while also improving downstream video generation and achieving consistent gains on T2V-CompBench and VBench-2.0.",
+      "published": "2026-12-29T04:24:46Z",
+      "updated": "2026-12-29T04:24:46Z",
+      "paper_url": "http://arxiv.org/abs/2612.45908v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.45908v1",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "seed_topic": "video_generation",
+      "matches": [
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.375,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.353,
+          "level": "low",
+          "reason": "关键词命中：video generation；arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": [
+            "video generation"
+          ]
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.25,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.156,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CV、cs.LG",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.LG",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "diffusion_rl",
+        "topic_name": "DiffusionRL",
+        "score": 0.375,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.AI、cs.CV、cs.LG",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Recent video generation models have advanced substantially in visual fidelity and motion modeling, yet generated videos still suffer from semantic and temporal inconsistencies.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.AI、cs.CV、cs.LG"
+      },
+      "first_seen_at": "2026-12-30T02:32:28.148183+00:00",
+      "last_seen_at": "2026-12-30T02:32:28.148183+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.16864v1",
@@ -41465,11 +41563,11 @@
     }
   ],
   "stats": {
-    "paper_count": 420,
-    "new_paper_count": 0,
+    "paper_count": 421,
+    "new_paper_count": 1,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-28T01:59:02.604935+00:00",
+    "collection_cutoff_iso": "2026-12-29T04:09:35.194541+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
@@ -41481,7 +41579,7 @@
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 2109099,
+    "data_bytes": 2113763,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
