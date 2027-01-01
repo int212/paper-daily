@@ -1,6 +1,6 @@
 {
-  "generated_at": "Thu, 31 Dec 2026 02:20:51 +0000",
-  "generated_at_iso": "2026-12-31T02:20:51.655947+00:00",
+  "generated_at": "Fri, 01 Jan 2027 02:32:59 +0000",
+  "generated_at_iso": "2027-01-01T02:32:59.838639+00:00",
   "config_source": "file",
   "topics": [
     {
@@ -8035,6 +8035,101 @@
       "first_seen_at": "2026-12-08T07:28:52.896527+00:00",
       "last_seen_at": "2026-12-08T07:28:52.896527+00:00",
       "retained_from_previous_run": true
+    },
+    {
+      "id": "2612.49677v1",
+      "source": "arXiv",
+      "title": "Overthinking Contagion Collapse: Finite-Budget Thinking-Mode Distillation Failure and Zero-Teacher RL Recovery",
+      "authors": [
+        "Yuanshuo Wang",
+        "Xiaolei Hou"
+      ],
+      "summary": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models. We audit short-horizon ($<12\\%$ epoch), finite-budget (1k-4k tokens), strict-$\\langle/\\mathrm{think}\\rangle$ post-training on Qwen3 (0.6B-8B) and diagnose Overthinking Contagion Collapse under token-level Exact-RKL. Distilling a verbose 4B thinking teacher into 0.6B cuts MATH-500@2048 by 18-22 pp across Reverse-KL, Forward-KL, JSD, and closure-filtered OPD ($p_{\\mathrm{H}}<0.001$), pushing unclosed truncation from 55.0% to 77.2%-81.2%. This failure is persistent. It survives longer horizons, LR/KL damping, exact float64 simplex Stop-Shield, official $T=0.6$ sampling, Forced-$\\langle/\\mathrm{think}\\rangle$, and 8B to 1.7B transfer. Fixed-prefix probing uncovers a 3.97-4.63x pre-closing hesitation surge on closed Base prefixes, while a common-closed principal-stratum audit traces OOD IFEval losses primarily to truncation spillover. Conversely, pure non-thinking answer-zone RKL avoids collapse, and zero-teacher length-aware RL cures truncation across scales. Our minimal diagnostic reference Budget-GRPO lifts 3-seed MATH@2048 by +15.8 pp (0.6B) and +23.9 pp (1.7B) under our marginal joint gate (matching published RL baselines, though Arora & Zanette Pareto-dominates both scales and conservative $df=2$ crossed-RE checks have limited power at $n=3$). Its zero-verifier twin, SelfSup-Budget-GRPO, matches Budget-GRPO (49.0% vs. 49.2%) and preserves OOD IFEval without teacher rollouts or ground-truth labels.",
+      "published": "2026-12-31T03:22:46Z",
+      "updated": "2026-12-31T03:22:46Z",
+      "paper_url": "http://arxiv.org/abs/2612.49677v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49677v1",
+      "categories": [
+        "cs.CL"
+      ],
+      "seed_topic": "opd_on_policy_distillation",
+      "matches": [
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.427,
+          "level": "medium",
+          "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL",
+          "keyword_hits": [
+            "on-policy distillation",
+            "OPD",
+            "policy distillation"
+          ]
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.219,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.094,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.062,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.CL",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.0,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "opd_on_policy_distillation",
+        "topic_name": "OPD / On-Policy Distillation",
+        "score": 0.427,
+        "level": "medium",
+        "reason": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL",
+        "keyword_hits": [
+          "on-policy distillation",
+          "OPD",
+          "policy distillation"
+        ]
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "On-policy distillation (OPD) from larger reasoning teachers is widely expected to strengthen small language models.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "关键词命中：on-policy distillation、OPD、policy distillation；arXiv 分类重合：cs.CL"
+      },
+      "first_seen_at": "2027-01-01T02:32:59.838639+00:00",
+      "last_seen_at": "2027-01-01T02:32:59.838639+00:00",
+      "retained_from_previous_run": false
     },
     {
       "id": "2612.15222v1",
@@ -17630,7 +17725,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.45908v1",
@@ -19240,7 +19335,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.47711v1",
@@ -19340,7 +19435,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.38163v1",
@@ -34564,6 +34659,92 @@
       "retained_from_previous_run": true
     },
     {
+      "id": "2612.49636v1",
+      "source": "arXiv",
+      "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+      "authors": [
+        "Yiqian Liang"
+      ],
+      "summary": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection. We propose FR-Score, a fixed-recipient score-intervention framework isolating the scalar interaction between menu-shared and candidate-relative prediction errors with candidate actions and the remaining score fixed. Its Decompose-Intervene-Diagnose design separates these errors, applies deletion, reassignment, background substitution, transport, and residual-direction interventions, and measures ranking, selected physical cost, and harmful winner changes. On MetaWorld Push, predicted-endpoint scoring outperforms executed-endpoint scoring. On Pick Place, same-state transport achieves positive interaction fidelity and lower selected costs than baseline and wrong-state controls. Deletion or reassignment worsens selection; background substitution reverses the interaction's effect. Same-state transport partly retains interaction value without reproducing its ranking. A prespecified Reach test confirms JEPA's residual-direction contribution beyond matched energy (\\ensuremath{\\geq}0.5 mm). Frozen score summaries help predict harmful winner changes, though improvement over a constant predictor is model dependent. A separate planning-time reranker improves open-loop Push cost by 1.733-2.263 mm, but closed-loop gains (\\mbox{0.606-0.636~mm}) remain below the 1 mm practical threshold. These offline diagnostics show that score fidelity, action ranking, and selected physical cost require separate evaluation, and endpoint-replacement effects are task dependent.",
+      "published": "2026-12-31T02:50:29Z",
+      "updated": "2026-12-31T02:50:29Z",
+      "paper_url": "http://arxiv.org/abs/2612.49636v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49636v1",
+      "categories": [
+        "cs.RO"
+      ],
+      "seed_topic": "video_world_model",
+      "matches": [
+        {
+          "topic_id": "video_world_model",
+          "topic_name": "Video World Model",
+          "score": 0.281,
+          "level": "low",
+          "reason": "arXiv 分类重合：cs.RO",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "opd_on_policy_distillation",
+          "topic_name": "OPD / On-Policy Distillation",
+          "score": 0.062,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "video_generation",
+          "topic_name": "Video Generation",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "kvcache_compression_storage_scheduling",
+          "topic_name": "KV cache 压缩与存储调度",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "diffusion_rl",
+          "topic_name": "DiffusionRL",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        },
+        {
+          "topic_id": "sparse_attention",
+          "topic_name": "Sparse Attention",
+          "score": 0.031,
+          "level": "low",
+          "reason": "文本语义与方向描述存在弱相关，需要人工复核。",
+          "keyword_hits": []
+        }
+      ],
+      "best_match": {
+        "topic_id": "video_world_model",
+        "topic_name": "Video World Model",
+        "score": 0.281,
+        "level": "low",
+        "reason": "arXiv 分类重合：cs.RO",
+        "keyword_hits": []
+      },
+      "chinese_summary": {
+        "problem": "未配置模型 API，当前仅基于标题、摘要和关键词生成基础摘要。",
+        "method": "Evaluation of visual world-model planners increasingly considers physical action selection alongside prediction accuracy, but predictions affect multiple score terms, obscuring what drives selection.",
+        "innovation": "需要接入模型 API 后自动抽取更精确的中文创新点。",
+        "evidence": "来源摘要可在论文原文中核验。",
+        "limitations": "基础模式不会阅读全文，也不会进行深度技术对比。",
+        "why_relevant": "arXiv 分类重合：cs.RO"
+      },
+      "first_seen_at": "2027-01-01T02:32:59.838639+00:00",
+      "last_seen_at": "2027-01-01T02:32:59.838639+00:00",
+      "retained_from_previous_run": false
+    },
+    {
       "id": "2612.40216v1",
       "source": "arXiv",
       "title": "Astra-Attn: Adaptive Sparsity Through Routing and Allocation for Video Diffusion Transformers",
@@ -38927,7 +39108,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.47616v1",
@@ -39024,7 +39205,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.25130v1",
@@ -40143,7 +40324,7 @@
       },
       "first_seen_at": "2026-12-31T02:20:51.655947+00:00",
       "last_seen_at": "2026-12-31T02:20:51.655947+00:00",
-      "retained_from_previous_run": false
+      "retained_from_previous_run": true
     },
     {
       "id": "2612.38234v1",
@@ -42123,23 +42304,23 @@
     }
   ],
   "stats": {
-    "paper_count": 427,
-    "new_paper_count": 6,
+    "paper_count": 429,
+    "new_paper_count": 2,
     "days": 1,
     "collection_mode": "incremental",
-    "collection_cutoff_iso": "2026-12-30T02:32:28.148183+00:00",
+    "collection_cutoff_iso": "2026-12-31T02:20:51.655947+00:00",
     "max_per_topic": 25,
     "llm_enabled": true,
     "llm_concurrency": 2,
     "recent_history_days": 45,
     "successful_fetches": 6,
     "failed_fetches": 0,
-    "retained_paper_count": 421,
-    "retained_recent_low_count": 310,
+    "retained_paper_count": 427,
+    "retained_recent_low_count": 316,
     "dropped_low_relevance_count": 0,
     "max_stored_papers": 800,
     "max_data_bytes": 8388608,
-    "data_bytes": 2143792,
+    "data_bytes": 2153920,
     "storage_trimmed_count": 0,
     "storage_trimmed_by_level": {
       "high": 0,
